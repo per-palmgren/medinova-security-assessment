@@ -5,7 +5,10 @@ Gruppens gemensamma repo för ITSX26 Kurs 3 – Grundläggande IT-säkerhet och 
 ## Grupp
 | Namn | Roll som undersöks | Ansvar |
 |------|--------------------|--------|
-|      |                    |        |
+| Martin Clarensius 
+  Oliver Lundstedt 
+  Per Palmgren  
+  Liibaan Abdulle   |                    |        |
 
 ## Struktur
 | Mapp | Innehåll | Byggs främst |
@@ -28,4 +31,4 @@ Gruppens gemensamma repo för ITSX26 Kurs 3 – Grundläggande IT-säkerhet och 
 - All AI-användning loggas i `ai/ai-use-log.md`.
 
 ## Underlag från kurs 2
-Länk till tidigare teamrepo: _(fyll i)_
+Länk till tidigare teamrepo: https://github.com/Martin-Clarensius/kurs2-ankorna
