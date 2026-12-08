@@ -20,6 +20,8 @@ Vi fick svar från en anställd på MediNova som arbetar med **försäljning (B2
 
 ## Svar per fråga
 
+**Gruppens tre prioriterade frågor:** [fyll i frågenummer, t.ex. 1, 2 och 3] · **Motivering:** [fyll i]
+
 ### 1. Vilka patienttjänster får inte stanna, och hur länge klarar ni ett avbrott?
 
 *Frågar: cybersäkerhetsrådgivare, \[namn\]. Syfte: styr hur vi prioriterar tillgångarna.*
