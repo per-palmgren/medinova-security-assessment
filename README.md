@@ -3,12 +3,26 @@
 Gruppens gemensamma repo för ITSX26 Kurs 3 – Grundläggande IT-säkerhet och Threat Modelling (7 dec 2026 – 5 feb 2027).
 
 ## Grupp
-| Namn | Roll som undersöks | Ansvar |
-|------|--------------------|--------|
-| Martin Clarensius 
-  Oliver Lundstedt 
-  Per Palmgren  
-  Liibaan Abdulle   |                    |        |
+| Namn | Roll som undersöks | Ansvar vecka 1 |
+|------|--------------------|----------------|
+| Martin Clarensius | [roll] | [ansvar] |
+| Oliver Lundstedt | [roll] | [ansvar] |
+| Per Palmgren | [roll] | [ansvar] |
+| Liibaan Abdulle | [roll] | [ansvar] |
+
+Roller att välja mellan: SOC-analytiker, informationssäkerhetsansvarig, GRC-/processpecialist, cybersäkerhetsrådgivare. Se `living-document/vecka-1/rollmatris.md`.
+
+## Var finns vad (vecka 1)
+| Artefakt | Fil |
+|----------|-----|
+| Living Document | `living-document/medinova-security-assessment.docx` |
+| A/E/U-logg (kursens mall) | `living-document/AEU-Logg/assumptions-evidence-unknowns.docx` |
+| Boiler Room 7/12 | `living-document/boiler-room/2026-12-07-boiler-room.md` |
+| Rollmatris | `living-document/vecka-1/rollmatris.md` |
+| Asset inventory | `living-document/vecka-1/asset-inventory.md` |
+| Task board | `team/task-board-export/vecka-1-task-board.md` |
+| Working agreement | `team/working-agreement.md` |
+| AI-use log | `ai/ai-use-log.md` |
 
 ## Struktur
 | Mapp | Innehåll | Byggs främst |
