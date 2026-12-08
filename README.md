@@ -5,7 +5,7 @@ Gruppens gemensamma repo för ITSX26 Kurs 3 – Grundläggande IT-säkerhet och 
 ## Grupp
 | Namn | Roll som undersöks | Ansvar vecka 1 |
 |------|--------------------|----------------|
-| Martin Clarensius | [roll] | [ansvar] |
+| Martin Clarensius | SOC-analytiker | [ansvar] |
 | Oliver Lundstedt | [roll] | [ansvar] |
 | Per Palmgren | [roll] | [ansvar] |
 | Liibaan Abdulle | [roll] | [ansvar] |
@@ -13,16 +13,16 @@ Gruppens gemensamma repo för ITSX26 Kurs 3 – Grundläggande IT-säkerhet och 
 Roller att välja mellan: SOC-analytiker, informationssäkerhetsansvarig, GRC-/processpecialist, cybersäkerhetsrådgivare. Se `living-document/vecka-1/rollmatris.md`.
 
 ## Var finns vad (vecka 1)
-| Artefakt | Fil |
-|----------|-----|
-| Living Document | `living-document/medinova-security-assessment.docx` |
-| A/E/U-logg (kursens mall) | `living-document/AEU-Logg/assumptions-evidence-unknowns.md` |
-| Boiler Room 7/12 | `living-document/boiler-room/2026-12-07-boiler-room.md` |
-| Rollmatris | `living-document/vecka-1/rollmatris.md` |
-| Asset inventory | `living-document/vecka-1/asset-inventory.md` |
-| Task board | `team/task-board-export/vecka-1-task-board.md` |
-| Working agreement | `team/working-agreement.md` |
-| AI-use log | `ai/ai-use-log.md` |
+| Artefakt | Fil | Extra |
+|----------|-----|-------|
+| Living Document | `living-document/medinova-security-assessment.docx` |  |
+| A/E/U-logg (kursens mall) | `living-document/AEU-Logg/assumptions-evidence-unknowns.md` |  |
+| Boiler Room 7/12 | `living-document/boiler-room/2026-12-07-boiler-room.md` |  |
+| Rollmatris | `living-document/vecka-1/rollmatris.md` |  |
+| Asset inventory | `living-document/vecka-1/asset-inventory.md` |  |
+| Task board | `team/task-board-export/vecka-1-task-board.md` |  |
+| Working agreement | `team/working-agreement.md` |  |
+| AI-use log | `ai/ai-use-log.md` | finns också under egna mappar för enskilda personer i gruppen |
 
 ## Struktur
 | Mapp | Innehåll | Byggs främst |
