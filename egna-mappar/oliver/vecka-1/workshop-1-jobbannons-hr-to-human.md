@@ -4,6 +4,8 @@ Oliver
 
 **Annons:** [IT-säkerhetsspecialist till Region Skåne](https://recruitment.idg.se/pages/it-sakerhetsspecialist-till-region-skane), enheten IT-säkerhet inom förvaltningen Digitalisering IT och MT (Lund).
 
+> Annonsen är inte längre publicerad, så länken kan sluta fungera. En sammanfattning av annonstexten finns i [annons-region-skane.md](annons-region-skane.md).
+
 **Referens:** Workshop 1 – Job postings.pdf (Fujitsu, Information Security Officer).
 
 ## 1. Markeringar från annonsen
