@@ -6,9 +6,9 @@ Gruppens gemensamma repo för ITSX26 Kurs 3 – Grundläggande IT-säkerhet och 
 | Namn | Roll som undersöks | Ansvar vecka 1 |
 |------|--------------------|----------------|
 | Martin Clarensius | SOC-analytiker | [ansvar] |
-| Oliver Lundstedt | [roll] | [ansvar] |
-| Per Palmgren | [roll] | [ansvar] |
-| Liibaan Abdulle | [roll] | [ansvar] |
+| Oliver Lundstedt | Security Officer | [ansvar] |
+| Per Palmgren | SOC-analytiker | [ansvar] |
+| Liibaan Abdulle | Cybersäkerhetsrådgivare | [ansvar] |
 
 Roller att välja mellan: SOC-analytiker, informationssäkerhetsansvarig, GRC-/processpecialist, cybersäkerhetsrådgivare. Se `living-document/vecka-1/rollmatris.md`.
 
