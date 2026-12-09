@@ -85,3 +85,34 @@ Utkast skrivet av Claude (AI) utifrån dagens chatt.
 ### Verifiering och beslut
 - Verifieringsmetod: Claude utgick från kursmaterialet och repot. Min egen kontroll: jag läste översättningen och förslaget till förberedelsefilen innan den sparades. Övrig egen kontroll: inte noterad.
 - Accepterat eller avvisat: accepterade rollen SOC-analytiker i rollmatrisen (en mening togs bort), förslagen om oväntat ansvar och fråga om MediNova samt texten i förberedelsefilen. Avvisade att byta ut namnen i en fil som inte är min. Arbetsfördelningen och organisationsöversikten har jag inte tagit ställning till.
+
+## Onsdag 9 december 2026
+
+Utkast skrivet av Claude (AI) utifrån dagens chatt.
+
+- Student och ägare: Martin Clarensius
+- Verktyg: Claude
+
+### 10:14, 10:14, 10:17, 10:18, 10:20, 10:21 och 10:23 – Anteckningar från mötet med MediNovas representant
+- Syfte: få det MediNovas representant sa under mötet nedskrivet som fakta.
+- Min information: jag sa att det jag berättade skulle skrivas upp som fakta och dikterade vad representanten sa om verksamheten, patientportalen, personalens användning av AI-chattbottar och misstänkta meddelanden. Jag nämnde också att bolagsledningen vill förstå om säkerheten är tillräcklig och att IT-leverantören säger att systemen är säkra.
+- Output: Claude skrev upp det i en faktalista, skilde på fakta och påståenden som inte är verifierade (till exempel leverantörens uttalande om att systemen är säkra) och ställde frågor om det som saknades.
+
+### 10:23 och 10:24 – Sammanfattning och dokument
+- Syfte: samla allt som sas under mötet så att gruppen kan använda det.
+- Min fråga: en sammanfattning av mötet och sedan ett dokument av den.
+- Output: Claude skrev sammanfattningen och ett dokument med verksamheten, system och drift, riskerna representanten tog upp, uppdraget och de obesvarade frågorna.
+
+### 10:28 – Svar på två frågor
+- Syfte: besvara två frågor: vad MediNova behöver för att fungera, och vad som händer om patientportalen, medicinska data eller bokningssystem blir otillgängliga samt tips om patientdatalagen och vårdgarantin.
+- Min fråga: Jag kollade igenom vårt repo och bollade ideer med claude för att kunna besvara frågorna. 
+- Output: Vi sökte upp aktuella uppgifter om patientdatalagen och Socialstyrelsens föreskrifter, vårdgarantin och cybersäkerhetslagen och skrev svar. Svaren skiljer på det som är känt och det som MediNovas representant inte sa. Claude nämnde att cybersäkerhetslagen kan gälla men att det måste kontrolleras.
+
+### 10:31 – Svaren i dokumentet
+- Syfte: samla svaren i samma dokument som mötesanteckningarna.
+- Min fråga: att lägga in svaren.
+- Output: Claude lade till delar om vad MediNova behöver för att fungera, konsekvenser vid avbrott, lagkrav, vad som behöver utredas och källor.
+
+### Verifiering och beslut
+- Verifieringsmetod: Claude utgick från det jag dikterade och från sidor hos Socialstyrelsen, länsstyrelserna och andra myndigheter, som finns som källor i dokumentet. Min egen kontroll: jag gick igenom mötessammanfattningen med gruppen på Discord (cirka 10:26). Kontroll av Claudes svar på de två frågorna och av lagkraven mot källorna: inte noterad ännu.
+- Accepterat eller avvisat: jag bad Claude lägga in svaren i dokumentet (10:31). Inget beslut om hur gruppen använder dem är noterat ännu.
