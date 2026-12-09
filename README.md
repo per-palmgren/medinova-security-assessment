@@ -17,7 +17,8 @@ Roller att välja mellan: SOC-analytiker, informationssäkerhetsansvarig, GRC-/p
 |----------|-----|-------|
 | Living Document | `living-document/medinova-security-assessment.docx` |  |
 | A/E/U-logg (kursens mall) | `living-document/AEU-Logg/assumptions-evidence-unknowns.md` |  |
-| Boiler Room 7/12 | `living-document/boiler-room/2026-12-07-boiler-room.md` |  |
+| Boiler Room 7/12 | `living-document/boiler-room/2026-12-07-boiler-room.md` |
+| Mötessammanfattning 9/12 | `living-document/kallor/2026-12-09-motessammanfattning-medinova.pdf` |  |
 | Rollmatris | `living-document/vecka-1/rollmatris.md` |  |
 | Asset inventory | `living-document/vecka-1/asset-inventory.md` |  |
 | Task board | `team/task-board-export/vecka-1-task-board.md` |  |
