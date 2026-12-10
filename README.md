@@ -23,7 +23,7 @@ Roller att välja mellan: SOC-analytiker, informationssäkerhetsansvarig, GRC-/p
 | Asset inventory | `living-document/vecka-1/asset-inventory.md` |  |
 | Task board | `team/task-board-export/vecka-1-task-board.md` |  |
 | Working agreement | `team/working-agreement.md` |  |
-| AI-use log | `ai/ai-use-log.md` | finns också under egna mappar för enskilda personer i gruppen |
+| AI-use log | `egna-mappar/<namn>/` | en individuell logg per person i gruppen |
 
 ## Struktur
 | Mapp | Innehåll | Byggs främst |
@@ -36,14 +36,13 @@ Roller att välja mellan: SOC-analytiker, informationssäkerhetsansvarig, GRC-/p
 | `risk/` | Risk Register v1/v2 och motivering av poäng | Preparation II → |
 | `compliance/applicability-matrix/` | GDPR, NIS2, DORA, PCI DSS, CER, CRA, ISO 27001 | Prep II / Async / Post-incident |
 | `team/` | Working agreement och export av task board | Preparation I |
-| `ai/` | AI-use log | Hela kursen |
 
 ## Arbetsregler
 - Ett Living Document – inga konkurrerande versioner.
 - Spara alltid redigerbar källa till diagram, inte bara PNG.
 - Antaganden markeras som antaganden (A-xxx), luckor som unknowns (U-xxx), evidens med källa (E-xxx).
 - Radera inte gamla A/E/U-poster – ändra status och motivera.
-- All AI-användning loggas i `ai/ai-use-log.md`.
+- All AI-användning loggas i den egna AI-loggen under `egna-mappar/<namn>/`.
 
 ## Underlag från kurs 2
 Länk till tidigare teamrepo: https://github.com/Martin-Clarensius/kurs2-ankorna
