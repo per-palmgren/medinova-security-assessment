@@ -85,3 +85,44 @@ Utkast skrivet av Claude (AI) utifrån dagens chatt.
 ### Verifiering och beslut
 - Verifieringsmetod: Claude utgick från kursmaterialet och repot. Min egen kontroll: jag läste översättningen och förslaget till förberedelsefilen innan den sparades. Övrig egen kontroll: inte noterad.
 - Accepterat eller avvisat: accepterade rollen SOC-analytiker i rollmatrisen (en mening togs bort), förslagen om oväntat ansvar och fråga om MediNova samt texten i förberedelsefilen. Avvisade att byta ut namnen i en fil som inte är min. Arbetsfördelningen och organisationsöversikten har jag inte tagit ställning till.
+
+## Onsdag 9 december 2026
+
+Utkast skrivet av Claude (AI) utifrån dagens chatt.
+
+- Student och ägare: Martin Clarensius
+- Verktyg: Claude
+
+### 10:14, 10:14, 10:17, 10:18, 10:20, 10:21 och 10:23 – Anteckningar från mötet med MediNovas representant
+- Syfte: få det MediNovas representant sa under mötet nedskrivet som fakta.
+- Min information: jag sa att det jag berättade skulle skrivas upp som fakta och dikterade vad representanten sa om verksamheten, patientportalen, personalens användning av AI-chattbottar och misstänkta meddelanden. Jag nämnde också att bolagsledningen vill förstå om säkerheten är tillräcklig och att IT-leverantören säger att systemen är säkra.
+- Output: Claude skrev upp det i en faktalista, skilde på fakta och påståenden som inte är verifierade (till exempel leverantörens uttalande om att systemen är säkra) och ställde frågor om det som saknades.
+
+### 10:23 och 10:24 – Sammanfattning och dokument
+- Syfte: samla allt som sas under mötet så att gruppen kan använda det.
+- Min fråga: en sammanfattning av mötet och sedan ett dokument av den.
+- Output: Claude skrev sammanfattningen och ett dokument med verksamheten, system och drift, riskerna representanten tog upp, uppdraget och de obesvarade frågorna.
+
+### 10:28 – Svar på två frågor
+- Syfte: besvara två frågor: vad MediNova behöver för att fungera, och vad som händer om patientportalen, medicinska data eller bokningssystem blir otillgängliga samt tips om patientdatalagen och vårdgarantin.
+- Min fråga: Jag kollade igenom vårt repo och bollade ideer med claude för att kunna besvara frågorna. 
+- Output: Vi sökte upp aktuella uppgifter om patientdatalagen och Socialstyrelsens föreskrifter, vårdgarantin och cybersäkerhetslagen och skrev svar. Svaren skiljer på det som är känt och det som MediNovas representant inte sa. Claude nämnde att cybersäkerhetslagen kan gälla men att det måste kontrolleras.
+
+### 10:31 – Svaren i dokumentet
+- Syfte: samla svaren i samma dokument som mötesanteckningarna.
+- Min fråga: att lägga in svaren.
+- Output: Claude lade till delar om vad MediNova behöver för att fungera, konsekvenser vid avbrott, lagkrav, vad som behöver utredas och källor.
+
+### Före 12:04 – Roller, tillgångar och avbrott (exakt klockslag gick inte att få fram)
+- Syfte: besvara två frågor om vilka roller och tillgångar MediNova behöver för att fungera och vad som krävs vid ett avbrott i IT-tjänsterna.
+- Min fråga: hur ska jag tänka kring de två frågorna, och sedan om loggen heter A/E/U-logg eller EAU-logg.
+- Output: Claude läste MediNovas faktablad och svarade med roller, tillgångar och steg före, under och efter ett avbrott. Claude skilde på fakta ur faktabladet och antaganden, och sa att fråga 2 hänvisade till sig själv så att avbrottet var oklart. Om loggen svarade Claude A/E/U-loggen.
+
+### Mellan cirka 12:40 och 13:38 – Förenkla diagrammen och förklaringar
+- Syfte: göra diagrammen lättare att läsa och förstå filerna.
+- Min fråga: att diagrammen var bra men lite flummiga och skulle förenklas, vad en markerad fil var och om jag kunde ta bort den, och vad DF på bilden betyder.
+- Output: Claude förenklade båda diagrammen och lade in de nya versionerna och att DF betyder dataflöde.
+
+### Verifiering och beslut
+- Verifieringsmetod: Claude utgick från det jag dikterade och från sidor hos Socialstyrelsen, länsstyrelserna och andra myndigheter, som finns som källor i dokumentet. Min egen kontroll: jag gick igenom mötessammanfattningen med gruppen på Discord (cirka 10:26). Kontroll av Claudes svar på de två frågorna och av lagkraven mot källorna: inte noterad ännu.
+- Accepterat eller avvisat: jag bad Claude lägga in svaren i dokumentet (10:31). Inget beslut om hur gruppen använder dem är noterat ännu.
