@@ -1,6 +1,6 @@
 # Asset inventory och intressenter – utkast inför workshop 9/12
 
-> **Status:** Utkast (AI-genererat, se `ai/ai-use-log.md`). Bygger **bara** på klientbriefingen i kursmaterialet och Boiler Room 7/12. Nästan allt om teknik är andrahandsuppgifter från en säljare och därför antaganden eller unknowns. Prioriteringen är ett förslag som gruppen ska diskutera och motivera.
+> **Status:** Utkast (AI-genererat, se `egna-mappar/Per/vecka-1/ai-log.md`). Bygger **bara** på klientbriefingen i kursmaterialet och Boiler Room 7/12. Nästan allt om teknik är andrahandsuppgifter från en säljare och därför antaganden eller unknowns. Prioriteringen är ett förslag som gruppen ska diskutera och motivera.
 
 Källor: **KB** = klientbriefing i kursmaterialet ("Börja här" avsnitt 2, Boiler Room-presentationen). **BR** = Boiler Room 7/12, `living-document/boiler-room/2026-12-07-boiler-room.md`.
 

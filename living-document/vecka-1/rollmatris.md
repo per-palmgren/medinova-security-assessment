@@ -1,6 +1,6 @@
 # Roll- och ansvarsmatris – utkast inför workshop 9/12
 
-> **Status:** Utkast (AI-genererat, se `ai/ai-use-log.md`). Rollbeskrivningarna bygger på studieguiden, inte på jobbannonserna. **Verifiera och komplettera mot jobbannonserna i Canvas på workshopen** – det är där kursen vill att ni översätter HR-språk till ansvar.
+> **Status:** Utkast (AI-genererat, se `egna-mappar/Per/vecka-1/ai-log.md`). Rollbeskrivningarna bygger på studieguiden, inte på jobbannonserna. **Verifiera och komplettera mot jobbannonserna i Canvas på workshopen** – det är där kursen vill att ni översätter HR-språk till ansvar.
 
 ## 1. Rollerna – vad äger, analyserar, beslutar och samarbetar de om?
 

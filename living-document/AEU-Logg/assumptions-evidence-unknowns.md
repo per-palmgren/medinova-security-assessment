@@ -9,7 +9,7 @@ Mall för ett spårbart och evidensbaserat säkerhetsarbete i MediNova-fallet. K
 | **Team** | Martin Clarensius, Oliver Lundstedt, Per Palmgren, Liibaan Abdulle |
 | **Week / sprint** | Vecka 1 · Preparation I |
 | **Date** | 2026-12-07 |
-| **Case owner** | [namn] |
+| **Case owner** | Per- |
 | **Review status** | Draft (Draft / Reviewed / Closed) |
 | **Reviewed by** |  |
 

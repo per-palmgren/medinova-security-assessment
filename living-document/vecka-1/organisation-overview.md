@@ -100,4 +100,4 @@ U-001 till U-003 (avbrott, reservrutin, IT-avdelning eller leverantör), U-006 (
 ## 10. Granskning
 
 - Skrivet av: Claude (utkast). Granskare i gruppen: [namn]. Granskad: [datum].
-- AI-användningen ska loggas i `ai/ai-use-log.md` och i den egna AI-loggen.
+- AI-användningen ska loggas i den egna AI-loggen under `egna-mappar/<namn>/`.
