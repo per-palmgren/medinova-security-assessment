@@ -113,6 +113,16 @@ Utkast skrivet av Claude (AI) utifrån dagens chatt.
 - Min fråga: att lägga in svaren.
 - Output: Claude lade till delar om vad MediNova behöver för att fungera, konsekvenser vid avbrott, lagkrav, vad som behöver utredas och källor.
 
+### Före 12:04 – Roller, tillgångar och avbrott (exakt klockslag gick inte att få fram)
+- Syfte: besvara två frågor om vilka roller och tillgångar MediNova behöver för att fungera och vad som krävs vid ett avbrott i IT-tjänsterna.
+- Min fråga: hur ska jag tänka kring de två frågorna, och sedan om loggen heter A/E/U-logg eller EAU-logg.
+- Output: Claude läste MediNovas faktablad och svarade med roller, tillgångar och steg före, under och efter ett avbrott. Claude skilde på fakta ur faktabladet och antaganden, och sa att fråga 2 hänvisade till sig själv så att avbrottet var oklart. Om loggen svarade Claude A/E/U-loggen.
+
+### Mellan cirka 12:40 och 13:38 – Förenkla diagrammen och förklaringar
+- Syfte: göra diagrammen lättare att läsa och förstå filerna.
+- Min fråga: att diagrammen var bra men lite flummiga och skulle förenklas, vad en markerad fil var och om jag kunde ta bort den, och vad DF på bilden betyder.
+- Output: Claude förenklade båda diagrammen och lade in de nya versionerna och att DF betyder dataflöde.
+
 ### Verifiering och beslut
 - Verifieringsmetod: Claude utgick från det jag dikterade och från sidor hos Socialstyrelsen, länsstyrelserna och andra myndigheter, som finns som källor i dokumentet. Min egen kontroll: jag gick igenom mötessammanfattningen med gruppen på Discord (cirka 10:26). Kontroll av Claudes svar på de två frågorna och av lagkraven mot källorna: inte noterad ännu.
 - Accepterat eller avvisat: jag bad Claude lägga in svaren i dokumentet (10:31). Inget beslut om hur gruppen använder dem är noterat ännu.
