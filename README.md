@@ -36,6 +36,7 @@ Roller att välja mellan: SOC-analytiker, informationssäkerhetsansvarig, GRC-/p
 | `risk/` | Risk Register v1/v2 och motivering av poäng | Preparation II → |
 | `compliance/applicability-matrix/` | GDPR, NIS2, DORA, PCI DSS, CER, CRA, ISO 27001 | Prep II / Async / Post-incident |
 | `team/` | Working agreement och export av task board | Preparation I |
+| `ai/` | Ligger under egna-mappar/studentnamn/vecka-* | Hela kursen |
 
 ## Arbetsregler
 - Ett Living Document – inga konkurrerande versioner.
