@@ -40,4 +40,4 @@ Kolumner: To Do, In Progress, Review och Done. Varje uppgift har ägare och revi
 - Spara alltid redigerbar källa till diagram, inte bara bild.
 - Markera antaganden som A-xxx, luckor som U-xxx och evidens med källa som E-xxx.
 - Radera inte gamla poster i loggen. Ändra status och motivera.
-- All AI-användning loggas i `ai/ai-use-log.md`.
+- All AI-användning loggas i den egna AI-loggen under `egna-mappar/<namn>/`.
