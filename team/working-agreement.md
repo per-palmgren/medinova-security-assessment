@@ -18,6 +18,15 @@
 ## Milstolpar
 - Veckovisa avstämmningar och följer tiderna för inlämningar i canvas kalendern. 
 
+## Sprintmål
+Före Boiler Room måndag 14 december har vi en granskad systemmodell med två dataflöden, och våra viktigaste frågor till MediNova i prioritetsordning. Alla i gruppen kan förklara dem.
+
+## Blockerare
+- Om man har fastnat och inte kommit vidare efter ungefär 30 minuter säger man till i Discord.
+- Man skriver vilket kort det gäller, vad som hindrar och vilken hjälp man behöver.
+- Scrum master (Per) följer upp och hjälper till att lösa det. Går det inte kontaktar Per läraren.
+- Beror det på att vi saknar information om MediNova lägger vi in det som en fråga (U-nummer) i loggen och arbetar vidare med ett markerat antagande.
+
 ## Definition of Done
 - Artefakten är granskad av en annan gruppmedlem, vi pushar till github genom våra egna grenar i vscode.
 - Källan är spårbar i github.
