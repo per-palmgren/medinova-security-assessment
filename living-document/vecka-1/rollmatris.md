@@ -1,7 +1,4 @@
-# Roll- och ansvarsmatris – utkast inför workshop 9/12
-
-> **Status:** Utkast (AI-genererat, se `ai/ai-use-log.md`). Rollbeskrivningarna bygger på studieguiden, inte på jobbannonserna. **Verifiera och komplettera mot jobbannonserna i Canvas på workshopen** – det är där kursen vill att ni översätter HR-språk till ansvar.
-
+# Roll- och ansvarsmatris 
 ## 1. Rollerna – vad äger, analyserar, beslutar och samarbetar de om?
 
 | Roll | Äger | Analyserar | Beslutar / rekommenderar | Samarbetar med | Typ av arbete |
@@ -15,7 +12,7 @@
 
 ## 2. Vem leder och vem stödjer i MediNova-situationer?
 
-Situationerna bygger på det vi vet från Boiler Room 7/12 (se `living-document/boiler-room/2026-12-07-boiler-room.md`).
+Situationerna bygger på det vi vet från Boiler Room 7/12 (se `living-document/boiler-room/2026-12-07-mötesanteckningar.md`).
 
 | Situation | Leder | Stödjer | Varför | Kopplade A/E/U |
 |-----------|-------|---------|--------|----------------|
@@ -32,12 +29,6 @@ Varje student väljer en roll att fördjupa sig i. Fyll i:
 | Student | Roll | Varför |
 |---------|------|--------|
 | **Martin Clarensius** | **SOC-analytiker** | Jag vill bygga en teknisk grund i larm, loggar och utredning. På sikt vill jag arbeta som informationssäkerhetsansvarig eller cybersäkerhetsrådgivare. |
-| Oliver Lundstedt | | |
-| Per Palmgren | | |
-| Liibaan Abdulle | | |
-
-## 4. Kontrollfrågor (studieguiden)
-
-- Varför kan en SOC-analytiker och en ISO bedöma samma händelse olika?
-- När behövs teknisk evidens, och när behövs styrning eller beslutsunderlag?
-- Vilken roll kommunicerar med kund eller ledning, och vilket underlag behöver den?
+| Oliver Lundstedt | **Security officer** | Saknar beskrivning|
+| Per Palmgren | **SOC-analytiker** | Jag vill bygga en teknisk grund i larm, loggar och utredning.|
+| Liibaan Abdulle | **Cybersäkerhetsrådgivare** | Saknar beskrivning|
