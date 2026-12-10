@@ -1,43 +1,35 @@
 # Working agreement
-
-> **Status:** Utkast skrivet av Claude (AI). Inte granskat av gruppen. Det som står här kommer från vad Martin har sagt eller från kursens mall och studieguide. Rutor med **[gruppen beslutar]** har ingen uppgift ännu och ska fyllas i av gruppen, inte av AI.
-
 ## Kommunikationsväg
-- Gruppen använder Slack och Discord, främst Discord (uppgift från Martin).
-- Förväntad svarstid: **[gruppen beslutar]**
-- Vad som hör hemma var (till exempel beslut, filer, snabba frågor): **[gruppen beslutar]**
+- Gruppen använder Slack och Discord, främst Discord.
+- Förväntad svarstid: Så snart man har möjlighet att svara, högst 2h/vardagar.
 
 ## Mötesform
-- När gruppen träffas, hur länge och vem som för anteckningar: **[gruppen beslutar]**
-- Beslut dokumenteras i repot (förslag från mallen: kort mötesanteckning i `team/`). **[gruppen beslutar]**
-
-## Blockerare
-- Hur och när man flaggar att man är blockerad: **[gruppen beslutar]**
+- När gruppen träffas, hur länge och vem som för anteckningar: Alla tar ansvar att anteckna vad som sägs och delar sin bild med gruppen för vidare diskussion. 
+- Beslut dokumenteras i repot.
 
 ## Konflikter
-När gruppen är oense (enligt studieguiden): dokumentera alternativen, evidensen och vilket antagande som gäller tills vidare. Vid oenighet om riskpoäng: dokumentera båda resonemangen, välj ett preliminärt värde och ange vad som skulle ändra bedömningen. Gruppen kan lägga till egna regler. **[gruppen beslutar]**
+- Vi följer ABC modellen och tar in en neutral medlare vid behov som t.ex lärare. 
+- Först pratar vi i gruppen. 
+- Beslut för arbetssätt ska i första hand röstas fram bland medlemmarna i gruppen.
 
 ## Frånvaro
-- Hur frånvaro meddelas och vem som tar över: **[gruppen beslutar]**
+- Man meddelar de andra gruppmedlemmarna om man inte kan delta eller delvis kan delta på avsedd tid för grupparbete eller boiler room. För boiler room så ska man meddela gruppen senast dagen innan, så att vi kan styra om detta och eventuellt arbeta på distans istället. 
 
-## Sprintmål
-Nuvarande sprint: vecka 1 (Preparation I).
-
-Förslag på mål (stod redan i uppgiftstavlans utkast, gruppen ska bekräfta): *Senast fredag 11 december har gruppen en gemensam bild av MediNovas verksamhet, tillgångar och system, med ett eget diagram och en loggad lista över antaganden, evidens och unknowns som alla i gruppen kan förklara.*
+## Milstolpar
+- Veckovisa avstämmningar och följer tiderna för inlämningar i canvas kalendern. 
 
 ## Definition of Done
-- [ ] Artefakten är granskad av en annan gruppmedlem (reviewer)
-- [ ] Källan är spårbar
-- [ ] Antaganden är markerade och finns i Assumptions, Evidence, Unknowns-loggen
-- [ ] Relaterade dokument är uppdaterade
-- [ ] AI-användning är loggad
+- Artefakten är granskad av en annan gruppmedlem, vi pushar till github genom våra egna grenar i vscode.
+- Källan är spårbar i github.
+- Antaganden är markerade och finns i Assumptions, Evidence, Unknowns-loggen.
+- Relaterade dokument är uppdaterade.
+- AI-användning är loggad.
 
 ## Task board
-Kolumner: To Do, In Progress, Review och Done. Varje uppgift har ägare och reviewer (en annan person än ägaren). Se `team/task-board-export/vecka-1-task-board.md`.
+- Finns i github under projekt i vårt team repository. 
 
 ## Arbetsregler från repots README
 - Ett Living Document, inga konkurrerande versioner.
-- Spara alltid redigerbar källa till diagram, inte bara bild.
 - Markera antaganden som A-xxx, luckor som U-xxx och evidens med källa som E-xxx.
 - Radera inte gamla poster i loggen. Ändra status och motivera.
-- All AI-användning loggas i `ai/ai-use-log.md`.
+- All AI-användning loggas i `egna-mappar/studentnamn/vecka-*/ai-log.md`.

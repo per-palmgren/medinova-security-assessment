@@ -3,12 +3,12 @@
 Gruppens gemensamma repo för ITSX26 Kurs 3 – Grundläggande IT-säkerhet och Threat Modelling (7 dec 2026 – 5 feb 2027).
 
 ## Grupp
-| Namn | Roll som undersöks | Ansvar vecka 1 |
-|------|--------------------|----------------|
-| Martin Clarensius | SOC-analytiker | [ansvar] |
-| Oliver Lundstedt | Security Officer | [ansvar] |
-| Per Palmgren | SOC-analytiker | [ansvar] |
-| Liibaan Abdulle | Cybersäkerhetsrådgivare | [ansvar] |
+| Namn | Roll som undersöks |
+|------|--------------------|
+| Martin Clarensius | SOC-analytiker |
+| Oliver Lundstedt | Security Officer |
+| Per Palmgren | SOC-analytiker |
+| Liibaan Abdulle | Cybersäkerhetsrådgivare |
 
 Roller att välja mellan: SOC-analytiker, informationssäkerhetsansvarig, GRC-/processpecialist, cybersäkerhetsrådgivare. Se `living-document/vecka-1/rollmatris.md`.
 
