@@ -10,6 +10,10 @@
 >
 > **Källhänvisningar:** E-, A- och U-ID:n finns i `living-document/AEU-Logg/assumptions-evidence-unknowns.md`. "Kursmaterialet Data flows" är PDF-filen Workshop 1, Data flows, och beskriver två scenarier (patientinloggning och visning av provsvar). Det är en kursillustration och inte bevisat hur MediNova faktiskt har byggt sina system.
 
+## Kort om modellen
+
+Patienten når MediNova genom patientportalen, som tar hjälp av en identitetstjänst vid inloggning och hämtar provsvar från journalsystemet. Personalen arbetar i journalsystemet och i Microsoft 365. Utanför MediNova finns IT-leverantören, betalleverantören och de offentliga parterna. Hur systemen faktiskt hänger ihop är till stor del okänt.
+
 ## 1. Avgränsning
 
 Modellen visar en patienttjänst (patientportalen) med två analyserade flöden, plus de övriga flöden som mötet 9 december gav underlag för. Andra system kommer in i takt med att unknowns besvaras.
@@ -56,6 +60,16 @@ DF-numren är samma som i dataflödesdiagrammet.
 
 Ingen kryptering eller transportprotokoll är nämnt för något flöde. Intervjupersonen sa att e-post "förstås är krypterad" (andrahand, Boiler Room 7 december). Det är inte evidens.
 
+**Diskuteras i gruppen:** flödena DF-09, DF-15 och DF-16 bygger på antaganden eller unknowns. Ska de vara kvar i modellen fram till att vi vet mer?
+
+### Följ flödena från aktör till resultat
+
+**Patientinloggning:** patienten skickar sina uppgifter till portalen (DF-01). Portalen frågar identitetstjänsten (DF-02), som kontrollerar dem mot användarkontona (DF-03). Den viktigaste förtroendegränsen går från internet in till portalen (TB-1).
+
+**Provsvar:** en inloggad patient begär sina svar (DF-04). Portalen frågar journalsystemet (DF-05), som läser i journaldatabasen (DF-06), och svaret visas för patienten (DF-07). Vi vet inte var det kontrolleras att patienten bara får se sina egna svar.
+
+Båda flödena bygger på kursens illustration. De visar inte hur MediNova faktiskt har byggt sina system.
+
 ### Analys av två flöden (studieguidens sex steg)
 
 **Patientinloggning (DF-01 till DF-03)**
@@ -91,6 +105,8 @@ Ingen kryptering eller transportprotokoll är nämnt för något flöde. Intervj
 | TB-5 | MediNova till 1177, primärvården, Försäkringskassan och regioner | Externa dataflöden med journalinformation | E-009, E-012, U-021 |
 | Antagen | Portalzon mot interna system, och laboratorie- och diagnostikutrustning mot övrigt nät | Vi vet inte om nätet är segmenterat | U-018, U-020, förslag U-036 |
 
+**Diskuteras i gruppen:** zonindelningen inne i MediNova är ett antagande. Är vi överens om att visa den i diagrammet?
+
 ## 5. Externa beroenden
 
 Outsourcad IT-leverantör (E1), Microsoft 365 (E2), betalleverantör (E3), 1177 och primärvården (E4), Försäkringskassan (E4), regionerna (E4). Nät, el, journalsystem och e-legitimation nämndes inte men verksamheten kan inte fungera utan dem (U-034).
@@ -99,18 +115,28 @@ Outsourcad IT-leverantör (E1), Microsoft 365 (E2), betalleverantör (E3), 1177 
 
 Befintliga poster: A-001, A-002, A-003, A-004, A-005 samt U-003, U-004, U-006, U-007, U-008, U-009, U-010, U-012, U-014, U-016, U-017, U-018, U-019, U-020, U-021, U-028, U-034.
 
-**Förslag till nya unknowns (finns inte i loggen ännu, gruppen avgör):**
+**Diskuteras i gruppen:** ska U-035 och U-036 läggas in i A/E/U-loggen? De finns inte där ännu.
 
 | ID (förslag) | Fråga | Varför | Vem kan svara |
 |---|---|---|---|
 | U-035 | Vem driftar identitetstjänsten (P2), och används samma tjänst för patienter och personal? | Avgör trust boundaries och vem som kan ändra behörigheter | IT-ansvarig, IT-leverantör |
 | U-036 | Är patientportalen skild från journalsystemet och interna system i nätet, eller ligger allt i samma nät? | Avgör var gränsen mellan portal och journal går | IT-ansvarig, IT-leverantör |
 
+### Tre största luckorna i modellen
+
+1. Vi vet inte hur patienten identifieras vid inloggning (U-009).
+2. Vi vet inte var behörigheten till en viss journal eller ett visst provsvar kontrolleras (U-007, A-002).
+3. Vi vet inte om nätet är uppdelat mellan portal, journalsystem och laboratorium (U-018, U-020).
+
+**Diskuteras i gruppen:** är det rätt tre luckor att lyfta på måndag?
+
 ## 7. Nästa steg inför Boiler Room 14 december
 
 - Ta med diagrammet och följ patientinloggningen (DF-01 till DF-03) och åtkomst till laboratoriesvar (DF-04 till DF-07) från aktör till resultat.
 - Markera i diagrammet vad modellen faktiskt visar och vad gruppen bara antar. Streckade linjer är antaganden.
 - Prioritera frågor: U-006, U-007, U-008, U-009 och U-011 (från Boiler Room 7 december), samt U-017, U-018 och U-020 för diagrammet.
+
+**Diskuteras i gruppen:** vem i gruppen som ställer frågorna och i vilken ordning.
 
 ## 8. Granskning
 
