@@ -4,7 +4,7 @@
 >
 > **Diagram (redigerbar källa och bild):**
 > - Systemkontext: `diagrams/system-context/medinova-system-context.dot` och `.png`
-> - Dataflöden: `diagrams/data-flows/medinova-data-flows.dot` och `.png`
+> - Dataflöden: `diagrams/data-flows/vecka-1-medinova-data-flows.dot` och `.png`
 >
 > **Så läser du diagrammen:** heldragen linje = stöds av evidens eller kursmaterial. Streckad linje = antagande eller okänt. Zonindelningen inne i MediNova är ett antagande, eftersom vi inte vet var något lagras eller hur nätet är uppdelat (U-018, U-020).
 >
