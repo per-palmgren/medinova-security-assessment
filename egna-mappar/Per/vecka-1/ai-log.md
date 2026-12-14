@@ -91,3 +91,65 @@ _Flyttat av Claude (AI) den 10 december 2026 från gruppens gemensamma logg `ai/
 - Output: `living-document/AEU-Logg/assumptions-evidence-unknowns.md`, `living-document/kallor/2026-12-09-motessammanfattning-medinova.pdf`.
 - Verifieringsmetod: jämfört version 1 och version 2 rad för rad; inga obesvarade frågor fick svar, så inga unknowns stängdes.
 - Accepterat eller avvisat: väntar på granskning.
+
+### 08.53 – Individuellt arbete i repot
+- Syfte: veta vilka delar av vecka 1 som är individuella och ska in i repot.
+- Min fråga: "Vad finns där som är individuellt arbete som skall in i repot?"
+- Output: Claude svarade att det egna systemkontext- eller dataflödesdiagrammet med trust boundaries är det tydligaste individuella kravet, plus egen AI-användning i AI-loggen och egna ägarskap på A/E/U-poster och uppgifter.
+
+### 08.54 – Jobbannonserna
+- Syfte: veta hur uppgiften om platsannonserna ska göras.
+- Min information: att vi ska läsa platsannonser och beskriva dem med två egna meningar.
+- Output: Claude svarade att meningarna bör skrivas av mig själv och erbjöd en mall i repot och återkoppling. Inga meningar skrevs av Claude.
+
+### 12.05 och 12.44 – Vad som återstår för teamet
+- Syfte: få en lägesbild av vad gruppen behöver göra.
+- Min fråga: "Vad är det som behövs av teamet fortfarande?" och "Hur ligger vi till nu?"
+- Output: Claude listade namn och ägarskap, roller, de tre prioriterade frågorna, genomgång av föreslagna prioriteringar, AI-användning och det egna diagrammet. Jag svarade att rollerna är klara och att jobbannonsmeningarna är individuella och ligger under egna-mappar.
+
+### 13.35 – Förberedelse inför workshopen 10 december
+- Syfte: veta vad som kan förberedas inför workshopen System Context and Ways of Working.
+- Min fråga: vad som är bra att tänka på och vad som kan förberedas, med workshoppresentationen bifogad.
+- Output: Claude sammanfattade förberedelserna och det att tänka på utifrån presentationen (bild 2, 5, 6, 9, 18 och 19).
+
+### 13.44 – Repot inför workshopen
+- Syfte: se vad som finns och saknas i repot inför workshopen.
+- Min fråga: "Hur ser det ut nu inför imorgon i repot?"
+- Output: Claude gick igenom main utan att ändra något och listade åtta saker som saknas eller är ofullständiga, bland annat redigerbar diagramkälla, uppgiftstavlan, working agreement, sprintmål och Definition of Done.
+
+### Verifiering och beslut (08.53–13.44)
+- Verifieringsmetod: Claude utgick från mina meddelanden, workshoppresentationen och repot. Egen kontroll: _(fyll i)_
+- Accepterat eller avvisat: _(fyll i)_
+
+## Torsdag 10 december 2026
+
+Utkast skrivet av Claude (AI) utifrån dagens chatt.
+
+- Student och ägare: Per Palmgren
+- Verktyg: Claude
+
+### 11.04 – Gruppens AI-logg till min egen logg
+- Syfte: gå över till individuella AI-loggar, eftersom innehållet i den gemensamma loggen bara var mitt arbete.
+- Min fråga: att Claude flyttar innehållet ur ai/ai-use-log.md till min egen AI-logg, så att den gemensamma filen kan tas bort.
+- Output: Claude flyttade posterna till avsnitten för 8 och 9 december i egna-mappar/Per/vecka-1/ai-log.md, tog bort ai/ai-use-log.md och ställde tre frågor.
+
+### 11.08 – Mina svar på Claudes frågor
+- Min information: posten från måndag 7 december gällde Oliver och inte mig, hänvisningarna till den gamla loggen ska ändras och dubbletterna ska bort.
+- Output: Claude tog bort måndagsposten ur min logg (den fanns redan i Olivers logg), ändrade hänvisningarna i README, working agreement, organisation overview, rollmatrisen och asset inventory, och tog bort dubbletterna från utkastet från klockan 17.00 den 9 december.
+
+### 11.09 – Push till min gren
+- Min fråga: "Du får gärna pusha"
+- Output: Claude pushade ändringen till grenen Per-Palmgren (commit f7c2447). Ingen pull request öppnades.
+
+### 14.57 – Vad som måste kompletteras i dag
+- Syfte: veta vad som återstår i repot.
+- Min fråga: "Vad är där mer som måste kompletteras idag?"
+- Output: Claude gick igenom main och grenen Per-Palmgren utan att ändra något och listade sex saker: redigerbar diagramkälla, sprintmål, ägare i A/E/U-loggen, U-035 och U-036, länkar i Living Document och trasiga länkar i README. Claude skrev att uppgiftstavlan i GitHub Projects och deadlines i Canvas är okända, och frågade var dataflow-facit.png kommer ifrån.
+
+### 15.01 – Milstolpe i stället för sprintmål
+- Min information: sprintmål heter nu milstolpe, och ägarna i A/E/U-loggen fylls i löpande.
+- Output: Claude kontrollerade att rubriken Milstolpar finns i team/working-agreement.md och påpekade att den inte anger något gemensamt resultat före måndag 14 december. Claude föreslog att gruppen lägger till en mening om det.
+
+### Verifiering och beslut
+- Verifieringsmetod: Claude utgick från mina meddelanden, repot, studieguiden och workshoppresentationen. Egen kontroll: _(fyll i)_
+- Accepterat eller avvisat: flytten av AI-loggen, som jag gav klartecken att pusha klockan 11.09. Övrigt: _(fyll i)_
