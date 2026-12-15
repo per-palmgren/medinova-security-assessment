@@ -2,7 +2,11 @@
 
 > **Status:** Utkast skrivet av Claude (AI) utifrån repot, kursmaterialet och mötesanteckningarna. Inte granskat av gruppen.
 > Allt som står här kommer från en namngiven källa. Det som inte är känt står som unknown med ID.
-> Källor: faktabladet i kursmaterialet (Workshop 4, Medinova Fact Sheet), Boiler Room 7 december (`living-document/boiler-room/2026-12-07-boiler-room.md`) och mötessammanfattningen 9 december (`living-document/kallor/2026-12-09-motessammanfattning-medinova.pdf`). E-, A- och U-ID:n finns i `living-document/AEU-Logg/assumptions-evidence-unknowns.md`.
+> Källor: faktabladet i kursmaterialet (Workshop 4, Medinova Fact Sheet), Boiler Room 7 december (`living-document/boiler-room.md/2026-12-07-mötesanteckningar.md`) och mötessammanfattningen 9 december (`living-document/kallor/2026-12-09-motessammanfattning-medinova.pdf`). E-, A- och U-ID:n finns i `living-document/AEU-Logg/assumptions-evidence-unknowns.md`.
+
+## Kort om MediNova
+
+MediNova är en vårdgivare med cirka 60 anställda som erbjuder provtagning, diagnostik och laboratorieanalys. Patienterna når verksamheten genom en patientportal. IT-driften är outsourcad, och det är oklart vem som ansvarar för säkerheten. Bokning, journal, laboratorium och portal är det som framför allt måste fungera.
 
 ## 1. Vad MediNova är
 
@@ -17,6 +21,8 @@
 | Personal: läkare, sjuksköterskor, laboratoriepersonal, administrativ personal och ett litet IT-team. | Faktabladet |
 
 **Motsägelse att följa upp:** Faktabladet säger "ett litet IT-team", medan Mötessammanfattningen och Boiler Room säger att IT-driften är outsourcad. Det är oklart vad IT-teamet gör och vad leverantören gör (U-003, U-006).
+
+**Diskuteras i gruppen:** hur vi beskriver IT-driften tills vi har fått svar.
 
 ## 2. Tjänster och målgrupper
 
@@ -40,6 +46,8 @@ Utifrån vad representanten sa (Mötessammanfattningen) och intervjun med sälja
 - Nät, el, journalsystem och e-legitimation nämndes inte, men verksamheten kan inte fungera utan dem. Vilka system det är vet vi inte (U-034).
 - Tjänsterna har legat nere i två dagar tidigare (E-003). Säljaren sa både att en dag per kvartal går att överleva och att systemet måste fungera hela tiden (A-006, U-001). Reservrutin nämndes inte (U-002).
 
+**Diskuteras i gruppen:** vilken tjänst som är viktigast och hur långt avbrott vi antar att den tål. Uppgifterna från Boiler Room säger emot varandra.
+
 ## 4. Information som MediNova hanterar
 
 Enligt Faktabladet: patienters namn och kontaktuppgifter, personidentitet, journaler och hälsoinformation, laboratorie- och diagnostikresultat, uppgifter om anställda, betalnings- och finansiell information samt användarkonton och inloggningsdata.
@@ -61,11 +69,13 @@ Var informationen lagras är okänt (U-018). Intervjupersonen i Boiler Room anto
 | 1177, primärvården och Försäkringskassan | Patientflöde, journal, intyg och ersättning | Mötessammanfattningen (E-012) |
 | Tillsynsmyndigheter: Socialstyrelsen, Inspektionen för vård och omsorg | Tillsyn. Vilka som gäller utreds vecka 2 | Boiler Room, Mötessammanfattningen (U-033) |
 
+Hur intressenterna påverkar eller påverkas står i intressentkartan i `asset-inventory.md`, avsnitt 3.
+
 ## 6. Ansvar
 
 | Fråga | Läge |
 |---|---|
-| Vem äger respektive tillgång (AS-001–AS-010) | Okänt (U-015) |
+| Vem äger respektive tillgång (AS-001–AS-011) | Okänt (U-015) |
 | Vem beslutar om behörigheter och administratörskonton | Okänt (U-007) |
 | Vem upptäcker och hanterar säkerhetshändelser | Okänt. "Det finns en kurre som håller på med det" (U-011) |
 | Vem ansvarar för säkerhetskopior | Okänt (U-012) |
@@ -80,11 +90,14 @@ Detta är gruppens slutsatser utifrån Mötessammanfattningen, inte uppgifter fr
 | Bokningssystemet | Patienter kan inte boka eller avboka, och besök kan missas |
 | Patientportalen | Inga remissbegäranden, ingen chatt och ingen identifiering via portalen |
 | Journalen och medicinska data | Personalen når inte tidigare uppgifter, vilket påverkar patientsäkerheten. Provsvar kan inte registreras eller delas |
+| Laboratoriet | Prover kan inte analyseras och provsvar försenas |
 | Betalning | Besök kan inte faktureras |
 | Försäkringskassans anslutning | Sjukintyg och underlag försenas, vilket drabbar patientens ersättning |
 | Anslutningen till primärvården och 1177 | MediNova blir sämre som valbar vårdgivare |
 
 Om information i stället röjs eller förvanskas (till exempel journaler eller provsvar) gäller konsekvenserna i `living-document/vecka-1/asset-inventory.md`, avsnitt 2 (konfidentialitet, riktighet, tillgänglighet).
+
+**Diskuteras i gruppen:** stämmer konsekvenserna ovan med hur gruppen ser det? De är våra egna slutsatser och inte uppgifter från MediNova.
 
 ## 8. Risker som nämndes, men inte är utredda
 
