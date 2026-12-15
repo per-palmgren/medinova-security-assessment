@@ -1,5 +1,12 @@
 # AI-logg, Martin Clarensius, ITSX26 kurs 3, vecka 1
 
+## Verifiering och beslut, vecka 1
+
+- **Verifieringsmetod:** Claude utgick från kursmaterialet, vårt repo och sidor hos myndigheter. Jag läste översättningen och förberedelsefilen innan den sparades och gick igenom mötessammanfattningen med gruppen.
+- **Godtaget:** texter och förslag som jag hade nytta av, bland annat förberedelsefilen, texten om blockerare och att innehåll skrevs in i gruppens filer.
+- **Avvisat:** sådant som inte behövdes eller inte var mitt att ändra, till exempel tre utkast och att byta ut namn i en annans fil.
+- **Inte kontrollerat:** lagkraven mot källorna och de uppdaterade gruppdokumenten.
+
 ## Loggen
 
 Tiderna är svensk tid.
@@ -30,10 +37,6 @@ Utkast skrivet av Claude (AI) utifrån dagens chatt.
 - Syfte: bestämma hur loggen ska skötas.
 - Min fråga: om utkast kan skrivas när datorn är avstängd, att loggen bara skrivs de dagar vi arbetat med grupparbetet och att verktyget anges som Claude.
 - Output: Claude ändrade upplägget för loggen.
-
-### Verifiering och beslut
-- Verifieringsmetod: Claude utgick från kursmaterialet, originalfilerna i Canvas och repot. Egen kontroll av svaren: inte noterad ännu.
-- Accepterat eller avvisat: inget beslut noterat ännu. Inget av Claudes innehåll har i den här chatten förts in i gruppens analys.
 
 ## Tisdag 8 december 2026
 
@@ -82,10 +85,6 @@ Utkast skrivet av Claude (AI) utifrån dagens chatt.
 - Min fråga: tips på oväntat ansvar och relevanta frågor om MediNova. Jag tyckte inte att något ansvar var särskilt oväntat.
 - Output: Claude föreslog formuleringen om oväntat ansvar och frågan om vem som upptäcker och hanterar säkerhetshändelser.
 
-### Verifiering och beslut
-- Verifieringsmetod: Claude utgick från kursmaterialet och repot. Min egen kontroll: jag läste översättningen och förslaget till förberedelsefilen innan den sparades. Övrig egen kontroll: inte noterad.
-- Accepterat eller avvisat: accepterade rollen SOC-analytiker i rollmatrisen (en mening togs bort), förslagen om oväntat ansvar och fråga om MediNova samt texten i förberedelsefilen. Avvisade att byta ut namnen i en fil som inte är min. Arbetsfördelningen och organisationsöversikten har jag inte tagit ställning till.
-
 ## Onsdag 9 december 2026
 
 Utkast skrivet av Claude (AI) utifrån dagens chatt.
@@ -123,6 +122,35 @@ Utkast skrivet av Claude (AI) utifrån dagens chatt.
 - Min fråga: att diagrammen var bra men lite flummiga och skulle förenklas, vad en markerad fil var och om jag kunde ta bort den, och vad DF på bilden betyder.
 - Output: Claude förenklade båda diagrammen och lade in de nya versionerna och att DF betyder dataflöde.
 
-### Verifiering och beslut
-- Verifieringsmetod: Claude utgick från det jag dikterade och från sidor hos Socialstyrelsen, länsstyrelserna och andra myndigheter, som finns som källor i dokumentet. Min egen kontroll: jag gick igenom mötessammanfattningen med gruppen på Discord (cirka 10:26). Kontroll av Claudes svar på de två frågorna och av lagkraven mot källorna: inte noterad ännu.
-- Accepterat eller avvisat: jag bad Claude lägga in svaren i dokumentet (10:31). Inget beslut om hur gruppen använder dem är noterat ännu.
+## Torsdag 10 december 2026
+
+Utkast skrivet av Claude (AI) utifrån dagens chatt.
+
+- Student och ägare: Martin Clarensius
+- Verktyg: Claude
+
+### Förmiddagen, före 10:42 – Roller och ansvar i gruppen (exakta klockslag gick inte att få fram)
+- Syfte: bestämma hur vi fördelar uppgifter och dokumentera vad rollerna innebär.
+- Min fråga: hur vi fyra ska fördela en uppgift, vad produktägare och Scrum master innebär och att skriva ett avtal om rollerna.
+- Min information: jag är produktägare, Per är Scrum master och Liibaan och Oliver är teammedlemmar.
+- Output: Claude förklarade rollerna, skrev ett första utkast för rollavtal och sparade det som team/roller-och-ansvar.md.
+
+### 12:04 och 12:06 – Vad som behöver göras
+- Syfte: få en samlad bild av vad som återstår i grupparbetet.
+- Min fråga: en genomgång av allt som behöver göras och sedan ett dokument av svaret.
+- Output: Claude gick igenom läget och skrev ett dokument med att göra-listan.
+
+### 14:51 – Konflikt i GitHub
+- Syfte: lösa en konflikt så att jag kunde pusha.
+- Min fråga: om Claude kunde lösa konflikten. Jag valde att behålla min version av statusraden i rollmatrisen.
+- Output: Claude löste konflikten och slog ihop grenarna lokalt. Jag pushade själv.
+
+### 14:59, 15:00, 15:03, 15:03 och 15:04 – Ny kontroll och blockerare
+- Syfte: se vad som återstår och förstå vad blockerare är i working agreement.
+- Min fråga: vad man skriver under blockerare och om det var allt som saknades.
+- Output: Claude förklarade vad en blockerare är. Jag lade själv in texten under blockerare.
+
+### 15:04 och 15:26 – Utkast till det som återstod
+- Syfte: få utkast till de punkter som saknades.
+- Min fråga: att skriva utkast och sedan att sluta skriva rubrikrader om att texten är ett utkast från Claude överst i dem.
+- Output: Claude skrev sex utkast och två diagram i min egen mapp och tog bort rubrikraderna.

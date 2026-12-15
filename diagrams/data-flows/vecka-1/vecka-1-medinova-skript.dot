@@ -1,0 +1,32 @@
+digraph flows {
+  graph [rankdir=LR, fontname="DejaVu Sans", labelloc=t, nodesep=0.5, ranksep=1.0, dpi=120,
+         label="MediNova – dataflöden (utkast)\nHeldragen linje = känt eller ur kursmaterialet     Streckad linje = antagande eller okänt     Röd ram = trust boundary"];
+  node [fontname="DejaVu Sans", shape=box, style="rounded,filled", fillcolor="#d9ead3"];
+  edge [fontname="DejaVu Sans", fontsize=10];
+  patient [label="Patient", shape=ellipse, fillcolor="#e8f0fe"];
+  personal [label="Personal", shape=ellipse, fillcolor="#e8f0fe"];
+  subgraph cluster_tb1 { label="Internet till MediNova"; color="#cc3333"; style=dashed; portal [label="Patientportal"]; }
+  subgraph cluster_int { label="MediNovas system (antagen zon)"; color="#1a56db"; style=dashed;
+    iam [label="Identitetstjänst"]; journal [label="Journalsystem"]; lab [label="Laboratorium"];
+    konton [label="Konton", shape=cylinder, fillcolor="#fce5cd"]; db [label="Journaldatabas", shape=cylinder, fillcolor="#fce5cd"]; }
+  subgraph cluster_ext { label="Externa parter (trust boundaries)"; color="#cc3333"; style=dashed;
+    node [fillcolor="#fff4d6"];
+    betal [label="Betalleverantör"]; m365 [label="Microsoft 365"]; externa [label="1177, primärvård,\nFörsäkringskassan"]; it [label="IT-leverantör"]; }
+  patient -> portal [label="DF-01 inloggning"];
+  portal -> iam [label="DF-02"];
+  iam -> konton [label="DF-03"];
+  patient -> portal [label="DF-04 begäran"];
+  portal -> journal [label="DF-05"];
+  journal -> db [label="DF-06"];
+  patient -> portal [label="DF-07 visning", dir=back];
+  patient -> portal [label="DF-08 bokning"];
+  portal -> journal [label="DF-09", style=dashed];
+  portal -> betal [label="DF-10 betalning"];
+  personal -> journal [label="DF-11 journalföring"];
+  personal -> m365 [label="DF-12"];
+  lab -> journal [label="DF-13 provsvar", style=dashed];
+  journal -> externa [label="DF-14", style=dashed];
+  journal -> it [label="DF-15 drift", style=dashed, dir=back];
+  iam -> it [label="DF-15", style=dashed, dir=back];
+  journal -> m365 [label="DF-16", style=dashed];
+}

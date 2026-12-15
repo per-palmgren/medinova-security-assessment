@@ -1,0 +1,22 @@
+digraph context {
+  graph [rankdir=TB, fontname="DejaVu Sans", labelloc=t, nodesep=0.6, ranksep=0.9, dpi=120,
+         label="MediNova – systemkontext (utkast)\nHeldragen linje = känt     Streckad linje = antagande eller okänt"];
+  node [fontname="DejaVu Sans", shape=box, style="rounded,filled", fillcolor="#fff4d6"];
+  edge [fontname="DejaVu Sans", fontsize=10];
+  patient [label="Patienter", shape=ellipse, fillcolor="#e8f0fe"];
+  personal [label="Personal", shape=ellipse, fillcolor="#e8f0fe"];
+  subgraph cluster_m { label="MediNova"; color="#1a56db"; style=rounded;
+    node [fillcolor="#d9ead3"];
+    portal [label="Patientportal"]; lab [label="Laboratorium"]; journal [label="Journalsystem"]; }
+  betal [label="Betalleverantör"]; it [label="IT-leverantör"];
+  externa [label="1177, primärvård,\nFörsäkringskassan"]; m365 [label="Microsoft 365"];
+  patient -> portal [label="bokning, inloggning"];
+  portal -> journal [style=dashed];
+  portal -> betal [label="betalning"];
+  lab -> journal [label="provsvar", style=dashed];
+  personal -> journal [label="journalföring"];
+  personal -> m365 [label="e-post, Teams"];
+  it -> journal [label="drift", style=dashed];
+  journal -> externa [label="journal, intyg", style=dashed];
+  journal -> m365 [label="patientdata?", style=dashed];
+}
