@@ -3,7 +3,7 @@
 Gruppens gemensamma repo för ITSX26 Kurs 3 – Grundläggande IT-säkerhet och Threat Modelling (7 dec 2026 – 5 feb 2027).
 
 ## Grupp
-| Namn | Roll som undersöks | Ansvar vecka 1 |
+| Namn | Roll som undersöks | Ansvar         |
 |------|--------------------|----------------|
 | Martin Clarensius | SOC-analytiker | [ansvar] |
 | Oliver Lundstedt | Security Officer | [ansvar] |
