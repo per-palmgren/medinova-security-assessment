@@ -119,7 +119,11 @@ _Flyttat av Claude (AI) den 10 december 2026 från gruppens gemensamma logg `ai/
 
 ### Verifiering och beslut (08.53–13.44)
 - Verifieringsmetod: Claude utgick från mina meddelanden, workshoppresentationen och repot. Egen kontroll: _(fyll i)_
+<<<<<<< HEAD
 - Accepterat eller avvisat: _(fyll i)_
+=======
+- Accepterat eller avvisat: pull request 15 godkändes och mergades av Martin Clarensius klockan 11.04. Övrigt: _(fyll i)_
+>>>>>>> 1323ea5d55fa6df4f2b13245df503aa493e05587
 
 ## Torsdag 10 december 2026
 
