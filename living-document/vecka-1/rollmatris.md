@@ -29,8 +29,11 @@ Varje student väljer en roll att fördjupa sig i. Fyll i:
 | Student | Roll | Varför |
 |---------|------|--------|
 | **Martin Clarensius** | **SOC-analytiker** | Jag vill bygga en teknisk grund i larm, loggar och utredning. På sikt vill jag arbeta som informationssäkerhetsansvarig eller cybersäkerhetsrådgivare. |
-| Oliver Lundstedt | **Security officer** | Saknar beskrivning|
-| Per Palmgren | **SOC-analytiker** | Jag vill bygga en teknisk grund i larm, loggar och utredning.|
-| Liibaan Abdulle | **Cybersäkerhetsrådgivare** | **Liibaan Abdulle – Cybersäkerhetsrådgivare**
+| Oliver Lundstedt | | |
+| Per Palmgren |**SOC-analytikier** | Jag är noggrann, stresstålig och gillar detektivarbetet i att spåra avvikelser och analysera säkerhetslarm för att skydda gruppens miljö mot hot." jag vill lära mig mer om rollen i stort. Utöver de verktyg vi redan arbetat med. 
+ |
+| Liibaan Abdulle | | |
+
+## 4. Kontrollfrågor (studieguiden)
 
 Jag vill utveckla min förmåga att identifiera säkerhetsrisker, förstå kunders verksamhetsbehov och rekommendera lämpliga säkerhetslösningar. Jag vill också lära mig att kommunicera tekniska risker på ett tydligt sätt till ledningen.|
