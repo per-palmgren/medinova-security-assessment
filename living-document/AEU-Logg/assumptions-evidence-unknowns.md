@@ -1,5 +1,7 @@
 # Assumptions, Evidence & Unknowns Log
 
+> **Threat records:** [T-01 Patient account takeover](../../threat-model/threat-records/T-01-patient-account-takeover.md) · [T-02 Patient views another patient's lab results](../../threat-model/threat-records/T-02-patient-views-another-patients-lab-results.md) · [alla threat records](../../threat-model/threat-records/)
+
 Mall för ett spårbart och evidensbaserat säkerhetsarbete i MediNova-fallet. Konverterad från kursens .docx-mall till Markdown.
 
 > **Syfte:** Mallen hjälper teamet att hålla isär vad ni vet, vad ni antar och vad ni ännu behöver ta reda på. Den ska uppdateras genom hela kursen och användas som underlag för analys, beslut och rekommendationer.
