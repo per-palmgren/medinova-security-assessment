@@ -50,3 +50,35 @@ Exakta klockslag per fråga gick inte att få fram. Det som går att säga är a
 - Syfte: förbereda onsdagens STRIDE-workshop.
 - Min fråga: vad "scope" betyder, hur man ska kunna svara på STRIDE-frågorna utifrån nuläget, att tabellen ska ha dataflöde, möjliga hot och det vi inte vet med fråga och U-nummer, en kolumn med möjliga lösningar, var tabellen ska ligga, vad mer som behövs till onsdag, att lägga in U-035 och U-036 och komplettera U-009 och U-020 i AEU-loggen, om "två saker som kan gå fel" betyder möjliga hot.
 - Output: Claude förklarade avgränsningen (DF-01 till DF-07), skrev tabellen med sex hot och möjliga lösningar och kopplade frågorna till poster i AEU-loggen. 
+
+## Onsdag 16 december 2026
+
+Utkast skrivet av Claude (AI) utifrån dagens chatt.
+
+- Student och ägare: Martin Clarensius
+- Verktyg: Claude
+
+För de två chattarna på förmiddagen gick det inte att få fram klockslag per fråga, bara när chattarna senast var aktiva.
+
+### Före 11:34 – Samtal med MediNovas brandväggs- och nätverksansvarige
+- Syfte: samla det som kom fram i klassens samtal med klienten.
+- Mina frågor: sammanfatta samtalen med Robert så att jag kan dela med gruppen, hur många samtal vi haft, och vilka evidens och okända saker vi har efter samtalen.
+- Output: Claude sammanfattade uttalandena (patientportal i DMZ, WAF, Entra ID, lokal Active Directory, leverantörskonton, auktorisering i journalsystemet) och skilde på klientens uttalanden, antaganden och okända saker. Jag bad Claude bortse från en röstinspelning som inte höll.
+
+### Före 11:48 – Granskning av en annan grupps hot
+- Syfte: ge kamratgranskning på en annan grupps fyra hot.
+- Min fråga: vi skulle granska deras hot, och jag tänkte att vi inte har fått information om att patienterna har tvåfaktorsautentisering (deras T-02).
+- Output: Claude jämförde med kursmaterialet, påpekade att källan inte verkade stämma, att personnummer inte står i lärarens diagram och att det borde vara en öppen fråga före åtgärden. Claude skrev ett förslag på kommentar till gruppen.
+
+### 14:05–14:10 – Läget i gruppen och senaste main
+- 14:05 Fråga: vad vi ska göra nu i gruppen. Output: Claude gick igenom repot och kursmaterialet och listade vad som var klart och vad som var kvar.
+- 14:07 Fråga: hur jag hämtar senaste versionen av main. Output: git-kommandon.
+- 14:07 Fråga: om Claude kunde göra det åt mig. Output: Claude hämtade main in i min gren utan konflikter och pushade inget.
+
+### 14:30–14:40 – Avslutning och länk till hoten
+- 14:30 Fråga: hur jag hämtar senaste main. Output: git-kommandot.
+- 14:33 Fråga: om det fanns mer att göra i dag. Output: en lista (pusha, pull request, kamratgranskning, länk, AI-logg, läsning inför torsdag).
+- 14:35 Mitt besked: vad som redan var gjort. Output: Claude kontrollerade att T-02 låg på main och att granskningen fanns under living-document/vecka-2.
+- 14:36 och 14:37 Frågor: vem som hade länkat och vad Claude menade med att länka hoten. Output: Claude förklarade att kursmaterialet ber om en länk från Living Document.
+- 14:39 Fråga: lägga in länken överst i loggen för antaganden, evidens och okända saker. Output: Claude lade in länkar till T-01, T-02 och mappen, utan commit eller push.
+- 14:40 Fråga: skriva dagens AI-logg. Output: detta utkast.
