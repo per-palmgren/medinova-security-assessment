@@ -1,0 +1,106 @@
+# Risk Register v1 – MediNova
+
+
+## Översikt
+
+| Risk ID | Risk title | Hot | Sannolikhet | Konsekvens | Poäng | Nivå | Risk owner |
+|---|---|---|---|---|---|---|---|
+| R-01 | Kontoövertagande i patientportalen med stulet lösenord | T-01 | 4 | 4 | 16 | Hög | IT-ansvarig |
+| R-02 | Patient ser en annan patients provsvar | T-02 | 3 | 5 | 15 | Hög | Förvaltaren av journalsystemet (okänd, U-037) |
+| R-03 | Åtkomst till patientjournaler kan inte spåras | T-03 | 4 | 4 | 16 | Hög | Verksamhetschef |
+| R-04 | Övertaget administratörskonto hos IT-leverantören | T-04 | 3 (förslag) | 5 (förslag) | 15 (förslag) | Hög | IT-ansvarig (förslag) |
+
+## R-01 – Kontoövertagande i patientportalen
+
+| Field | Innehåll |
+|---|---|
+| **Risk ID** | R-01 |
+| **Risk title** | Kontoövertagande i patientportalen med stulet lösenord |
+| **Affected asset** | AS-004 Patientportalen, AS-005 Identiteter och inloggning, AS-011 Provresultaten |
+| **Component** | Patientportalen och Entra ID, DF-01 till DF-03 |
+| **Threat category** | Spoofing (STRIDE), [T-01](../threat-model/threat-records/T-01-patient-account-takeover.md) |
+| **Threat scenario** | En angripare loggar in som en riktig patient med patientens stulna användarnamn och lösenord och läser patientens provsvar. |
+| **Vulnerability / weakness** | Ett lösenord kan räcka för att logga in. Det är inte bekräftat (U-009). |
+| **Attack path** | Angriparen får tag på lösenordet, till exempel genom nätfiske eller en tidigare läcka, och loggar in över internet. WAF:en släpper igenom begäran eftersom den ser ut som en vanlig inloggning. Entra ID utfärdar en token och portalen visar provsvaren. |
+| **Potential consequences** | Patientens hälsouppgifter röjs. Angriparen kan boka eller avboka i patientens namn. Personuppgiftsincident som kan behöva anmälas till IMY, och skadat förtroende. |
+| **Existing controls** | Portalen står i en DMZ (E-021). En WAF finns (E-022). Patienter finns bara i Entra ID, inte i lokal AD (E-023). Inloggning i flera steg och spärr efter misslyckade försök är inte verifierade. |
+| **Likelihood** | 4 |
+| **Impact** | 4 |
+| **Initial risk score** | 16 – Hög |
+| **Proposed treatment** | Reduce. Kräv inloggning i flera steg för patienter, och spärra eller fördröj inloggningen efter upprepade misslyckade försök. |
+| **Risk owner** | IT-ansvarig, tillsammans med den som förvaltar Entra ID |
+| **Assumptions / unknowns** | U-009 (om flera steg krävs), U-014 (om åtkomst loggas). Flerfaktorsautentisering är ett föreskriftskrav för patienters egen åtkomst (HSLF-FS 2016:40, 4 kap. 11 §). Kravet visar inte att skyddet finns. Om det visar sig finnas ska sannolikheten sänkas. |
+| **Residual risk** | Inte bedömd. Bedöms när åtgärderna är införda och testade. Gruppens förväntade nivå: 2 × 4 = 8, medel. |
+
+## R-02 – Patient ser en annan patients provsvar
+
+| Field | Innehåll |
+|---|---|
+| **Risk ID** | R-02 |
+| **Risk title** | Patient ser en annan patients provsvar |
+| **Affected asset** | AS-001 Patientjournaler, AS-011 Provresultaten |
+| **Component** | Patientportalen och journalsystemet, DF-04 till DF-07 |
+| **Threat category** | Information Disclosure (STRIDE), [T-02](../threat-model/threat-records/T-02-patient-views-another-patients-lab-results.md) |
+| **Threat scenario** | En inloggad patient ändrar patient-ID i en begäran och får se någon annans provsvar. |
+| **Vulnerability / weakness** | Systemet kanske inte kontrollerar att provsvaren tillhör den inloggade patienten (U-035). |
+| **Attack path** | Angriparen loggar in med sitt eget konto, hittar ett ID i begäran, byter till en annan patients ID och skickar den igen. Att begäran innehåller ett ID som går att ändra är inte bekräftat. |
+| **Potential consequences** | Många patienters provsvar kan läsas av en enda person. Personuppgiftsincident som kan behöva anmälas till IMY, och skadat förtroende. |
+| **Existing controls** | Inloggning krävs (E-022, E-023). Kontroll av vem som äger provsvaret är inte verifierad. Brandväggsansvarig tror att journalsystemet gör den (A-012, låg säkerhet). |
+| **Likelihood** | 3 |
+| **Impact** | 5 |
+| **Initial risk score** | 15 – Hög |
+| **Proposed treatment** | Reduce. Kontrollera på serversidan vid varje begäran att provsvaret tillhör den inloggade patienten. Utgå från identiteten i sessionen, aldrig från ett ID som patienten skickar. Testa kontrollen i testmiljö och granska loggar efter tidigare obehörig åtkomst. |
+| **Risk owner** | Förvaltaren av journalsystemet. Personen är okänd (U-037). |
+| **Assumptions / unknowns** | A-012, U-035, U-037 och U-041 (hur journalsystemet vet vilken patient som är inloggad). Det är inte känt om svagheten finns eller har utnyttjats. |
+| **Residual risk** | Inte bedömd. Bedöms när kontrollen är införd och testad. Gruppens förväntade nivå: 1 × 5 = 5, låg. |
+
+## R-03 – Åtkomst till patientjournaler kan inte spåras
+
+| Field | Innehåll |
+|---|---|
+| **Risk ID** | R-03 |
+| **Risk title** | Åtkomst till patientjournaler kan inte spåras |
+| **Affected asset** | AS-001 Patientjournaler |
+| **Component** | Journalsystemet och journaldatabasen. T-03 anger DF-04 till DF-07. STRIDE-hypotesen anger DF-11 (personalens åtkomst). Gruppen behöver välja eller ta med båda. |
+| **Threat category** | Repudiation (STRIDE), [T-03](../threat-model/threat-records/T-03-repudiation-patient-record-access.md) |
+| **Threat scenario** | En användare läser en patients journal och nekar sedan till det. MediNova kan inte visa vem som har läst vad. |
+| **Vulnerability / weakness** | Loggar över åtkomst kan saknas eller vara ofullständiga (U-014). |
+| **Attack path** | En användare öppnar en journal utan att behöva den i arbetet. Åtkomsten loggas inte med identitet, patient och tidpunkt. När användaren nekar finns inget som går att kontrollera. |
+| **Potential consequences** | Obehörig läsning upptäcks inte och kan inte utredas. Incidentutredningar försenas, och det blir oklart vem som är ansvarig. |
+| **Existing controls** | Inga verifierade. Om åtkomst loggas och om loggar granskas är okänt (U-014). |
+| **Likelihood** | 4 |
+| **Impact** | 4 |
+| **Initial risk score** | 16 – Hög |
+| **Proposed treatment** | Reduce. Logga varje åtkomst med användare, patient, tidpunkt och åtgärd. Skydda loggen mot ändring och granska den regelbundet. |
+| **Risk owner** | Verksamhetschefen ansvarar för granskningen. Journalsystemets förvaltare (U-037) tar fram loggen. |
+| **Assumptions / unknowns** | U-014. Hur länge loggar sparas och vem som äger dem är okänt. Loggning, stickprovskontroller och lagring i minst fem år är föreskriftskrav (HSLF-FS 2016:40, 4 kap. 9–9 b §§). Kravet visar inte att det görs. |
+| **Residual risk** | Inte bedömd. Bedöms när loggning och granskning är införda och testade. Gruppens förväntade nivå: 2 × 3 = 6, medel. |
+
+## R-04 – Övertaget administratörskonto hos IT-leverantören
+
+| Field | Innehåll |
+|---|---|
+| **Risk ID** | R-04 |
+| **Risk title** | Övertaget administratörskonto hos IT-leverantören |
+| **Affected asset** | AS-001 Patientjournaler, AS-004 Patientportalen, AS-005 Identiteter och inloggning |
+| **Component** | Hanteringsnätverket och admininloggningen, DF-15a till DF-15d |
+| **Threat category** | Elevation of Privilege (STRIDE), [T-04](../threat-model/threat-records/T-04-vendor-admin-account-takeover.md) |
+| **Threat scenario** | En angripare tar över ett av leverantörens administratörskonton och når journalsystemet, identitetstjänsten och patientportalen. |
+| **Vulnerability / weakness** | Flerfaktorsautentisering för leverantörskonton är inte bekräftad (U-008, U-039). Kontona kan vara delade (U-039) och leverantören kan troligen logga in när som helst (A-004, låg säkerhet). |
+| **Attack path** | Angriparen får tag på inloggningsuppgifterna, till exempel genom nätfiske mot en anställd hos leverantören, loggar in på distans som leverantören och använder kontots rättigheter. |
+| **Potential consequences** | Patientdata kan kopieras i stor mängd, konton och journaler kan ändras och system kan stängas av eller krypteras. Aktiviteten kan se ut som vanligt leverantörsarbete. |
+| **Existing controls** | Ett eller två särskilt skyddade leverantörskonton (E-027). Vad skyddet består av är okänt. Det finns ett SLA (E-007), men innehållet är inte granskat (U-006). |
+| **Likelihood** | 3 – förslag. Få konton gör angreppsytan liten, men skyddet och åtkomsttiderna är inte verifierade. |
+| **Impact** | 5 – förslag. Kontot når flera centrala system samtidigt, så konfidentialitet, riktighet och tillgänglighet påverkas. |
+| **Initial risk score** | 15 – Hög (förslag) |
+| **Proposed treatment** | Reduce. Kräv flerfaktorsautentisering och personliga konton. Begränsa kontona till de system leverantören förvaltar. Öppna åtkomsten bara när den behövs och är godkänd. Logga och granska alla admininloggningar. |
+| **Risk owner** | IT-ansvarig (förslag). Vem som beslutar om administratörskonton är okänt (U-007). |
+| **Assumptions / unknowns** | A-004, U-006, U-007, U-008, U-014, U-039, U-040. |
+| **Residual risk** | Inte bedömd. Bedöms när åtgärderna är införda och testade. |
+
+## Gruppen behöver besluta
+
+1. Poäng och ägare för R-04.
+2. Om nivågränserna stämmer med Risk Scoring Rubric.
+3. Om R-03 gäller patientportalen (DF-04 till DF-07), personalens åtkomst (DF-11) eller båda.
+4. Vem som granskar registret. Ingen granskar sin egen del enligt rollavtalet.
