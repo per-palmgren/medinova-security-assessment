@@ -1,9 +1,6 @@
 # STRIDE – första hothypoteser (vecka 2)
 
-> **Status:** Utkast skrivet av Claude (AI) tillsammans med Martin. Inte granskat av gruppen.
-> Hoten är hypoteser utifrån nuläget, inte konstaterade brister. Inget är testat.
-
-Diagram: [nuläget](../../diagrams/data-flows/vecka-2-medinova-nulaget.png)
+Diagram: [nuläget](../../diagrams/data-flows/vecka-2/vecka-2-medinova-nulaget.png)
 Logg: [AEU-loggen](../../living-document/AEU-Logg/assumptions-evidence-unknowns.md)
 
 | STRIDE | Dataflöde | Möjligt hot | Det här vet vi inte | Möjlig lösning |
