@@ -1,14 +1,16 @@
 # Risk Register v1 – MediNova
 
 
+Nivåer enligt kursens Risk Scoring Rubric: 1–4 Low, 5–9 Moderate, 10–16 High, 17–25 Critical.
+
 ## Översikt
 
 | Risk ID | Risk title | Hot | Sannolikhet | Konsekvens | Poäng | Nivå | Risk owner |
 |---|---|---|---|---|---|---|---|
-| R-01 | Kontoövertagande i patientportalen med stulet lösenord | T-01 | 4 | 4 | 16 | Hög | IT-ansvarig |
-| R-02 | Patient ser en annan patients provsvar | T-02 | 3 | 5 | 15 | Hög | Förvaltaren av journalsystemet (okänd, U-037) |
-| R-03 | Åtkomst till patientjournaler kan inte spåras | T-03 | 4 | 4 | 16 | Hög | Verksamhetschef |
-| R-04 | Övertaget administratörskonto hos IT-leverantören | T-04 | 3 (förslag) | 5 (förslag) | 15 (förslag) | Hög | IT-ansvarig (förslag) |
+| R-01 | Kontoövertagande i patientportalen med stulet lösenord | T-01 | 4 | 4 | 16 | High | IT-ansvarig |
+| R-02 | Patient ser en annan patients provsvar | T-02 | 3 | 5 | 15 | High | Förvaltaren av journalsystemet (okänd, U-037) |
+| R-03 | Åtkomst till patientjournaler kan inte spåras | T-03 | 4 | 4 | 16 | High | Verksamhetschef |
+| R-04 | Övertaget administratörskonto hos IT-leverantören | T-04 | 3 (förslag) | 5 (förslag) | 15 (förslag) | High | IT-ansvarig (förslag) |
 
 ## R-01 – Kontoövertagande i patientportalen
 
@@ -26,11 +28,11 @@
 | **Existing controls** | Portalen står i en DMZ (E-021). En WAF finns (E-022). Patienter finns bara i Entra ID, inte i lokal AD (E-023). Inloggning i flera steg och spärr efter misslyckade försök är inte verifierade. |
 | **Likelihood** | 4 |
 | **Impact** | 4 |
-| **Initial risk score** | 16 – Hög |
+| **Initial risk score** | 16 – High |
 | **Proposed treatment** | Reduce. Kräv inloggning i flera steg för patienter, och spärra eller fördröj inloggningen efter upprepade misslyckade försök. |
 | **Risk owner** | IT-ansvarig, tillsammans med den som förvaltar Entra ID |
 | **Assumptions / unknowns** | U-009 (om flera steg krävs), U-014 (om åtkomst loggas). Flerfaktorsautentisering är ett föreskriftskrav för patienters egen åtkomst (HSLF-FS 2016:40, 4 kap. 11 §). Kravet visar inte att skyddet finns. Om det visar sig finnas ska sannolikheten sänkas. |
-| **Residual risk** | Inte bedömd. Bedöms när åtgärderna är införda och testade. Gruppens förväntade nivå: 2 × 4 = 8, medel. |
+| **Residual risk** | Inte bedömd. Bedöms när åtgärderna är införda och testade. Gruppens förväntade nivå: 2 × 4 = 8, Moderate. |
 
 ## R-02 – Patient ser en annan patients provsvar
 
@@ -48,11 +50,11 @@
 | **Existing controls** | Inloggning krävs (E-022, E-023). Kontroll av vem som äger provsvaret är inte verifierad. Brandväggsansvarig tror att journalsystemet gör den (A-012, låg säkerhet). |
 | **Likelihood** | 3 |
 | **Impact** | 5 |
-| **Initial risk score** | 15 – Hög |
+| **Initial risk score** | 15 – High |
 | **Proposed treatment** | Reduce. Kontrollera på serversidan vid varje begäran att provsvaret tillhör den inloggade patienten. Utgå från identiteten i sessionen, aldrig från ett ID som patienten skickar. Testa kontrollen i testmiljö och granska loggar efter tidigare obehörig åtkomst. |
 | **Risk owner** | Förvaltaren av journalsystemet. Personen är okänd (U-037). |
 | **Assumptions / unknowns** | A-012, U-035, U-037 och U-041 (hur journalsystemet vet vilken patient som är inloggad). Det är inte känt om svagheten finns eller har utnyttjats. |
-| **Residual risk** | Inte bedömd. Bedöms när kontrollen är införd och testad. Gruppens förväntade nivå: 1 × 5 = 5, låg. |
+| **Residual risk** | Inte bedömd. Bedöms när kontrollen är införd och testad. Gruppens förväntade nivå: 1 × 5 = 5, Moderate. |
 
 ## R-03 – Åtkomst till patientjournaler kan inte spåras
 
@@ -70,11 +72,11 @@
 | **Existing controls** | Inga verifierade. Om åtkomst loggas och om loggar granskas är okänt (U-014). |
 | **Likelihood** | 4 |
 | **Impact** | 4 |
-| **Initial risk score** | 16 – Hög |
+| **Initial risk score** | 16 – High |
 | **Proposed treatment** | Reduce. Logga varje åtkomst med användare, patient, tidpunkt och åtgärd. Skydda loggen mot ändring och granska den regelbundet. |
 | **Risk owner** | Verksamhetschefen ansvarar för granskningen. Journalsystemets förvaltare (U-037) tar fram loggen. |
 | **Assumptions / unknowns** | U-014. Hur länge loggar sparas och vem som äger dem är okänt. Loggning, stickprovskontroller och lagring i minst fem år är föreskriftskrav (HSLF-FS 2016:40, 4 kap. 9–9 b §§). Kravet visar inte att det görs. |
-| **Residual risk** | Inte bedömd. Bedöms när loggning och granskning är införda och testade. Gruppens förväntade nivå: 2 × 3 = 6, medel. |
+| **Residual risk** | Inte bedömd. Bedöms när loggning och granskning är införda och testade. Gruppens förväntade nivå: 2 × 3 = 6, Moderate. |
 
 ## R-04 – Övertaget administratörskonto hos IT-leverantören
 
@@ -92,15 +94,14 @@
 | **Existing controls** | Ett eller två särskilt skyddade leverantörskonton (E-027). Vad skyddet består av är okänt. Det finns ett SLA (E-007), men innehållet är inte granskat (U-006). |
 | **Likelihood** | 3 – förslag. Få konton gör angreppsytan liten, men skyddet och åtkomsttiderna är inte verifierade. |
 | **Impact** | 5 – förslag. Kontot når flera centrala system samtidigt, så konfidentialitet, riktighet och tillgänglighet påverkas. |
-| **Initial risk score** | 15 – Hög (förslag) |
+| **Initial risk score** | 15 – High (förslag) |
 | **Proposed treatment** | Reduce. Kräv flerfaktorsautentisering och personliga konton. Begränsa kontona till de system leverantören förvaltar. Öppna åtkomsten bara när den behövs och är godkänd. Logga och granska alla admininloggningar. |
 | **Risk owner** | IT-ansvarig (förslag). Vem som beslutar om administratörskonton är okänt (U-007). |
 | **Assumptions / unknowns** | A-004, U-006, U-007, U-008, U-014, U-039, U-040. |
-| **Residual risk** | Inte bedömd. Bedöms när åtgärderna är införda och testade. |
+| **Residual risk** | Inte bedömd. Bedöms när åtgärderna är införda och testade. Förslag på förväntad nivå, inte beslutat av gruppen: 2 × 5 = 10, High. |
 
 ## Gruppen behöver besluta
 
-1. Poäng och ägare för R-04.
-2. Om nivågränserna stämmer med Risk Scoring Rubric.
-3. Om R-03 gäller patientportalen (DF-04 till DF-07), personalens åtkomst (DF-11) eller båda.
-4. Vem som granskar registret. Ingen granskar sin egen del enligt rollavtalet.
+1. Poäng och ägare för R-04. Förslag: 3 × 5 = 15, High, med IT-ansvarig som ägare. Motivering finns i [scoring-rationale/](scoring-rationale/risk-register-v1-motivering.md).
+2. Om R-03 gäller patientportalen (DF-04 till DF-07), personalens åtkomst (DF-11) eller båda. Förslag: båda, eftersom scenariot (någon läser en journal och det går inte att visa vem) och åtgärden (logga varje åtkomst) är desamma.
+3. Vem som granskar registret. Ingen granskar sin egen del enligt rollavtalet.
