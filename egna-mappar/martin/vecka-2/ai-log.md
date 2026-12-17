@@ -82,3 +82,35 @@ För de två chattarna på förmiddagen gick det inte att få fram klockslag per
 - 14:36 och 14:37 Frågor: vem som hade länkat och vad Claude menade med att länka hoten. Output: Claude förklarade att kursmaterialet ber om en länk från Living Document.
 - 14:39 Fråga: lägga in länken överst i loggen för antaganden, evidens och okända saker. Output: Claude lade in länkar till T-01, T-02 och mappen, utan commit eller push.
 - 14:40 Fråga: skriva dagens AI-logg. Output: detta utkast.
+
+## Torsdag 17 december 2026
+
+Utkast skrivet av Claude (AI) utifrån dagens chatt.
+
+- Student och ägare: Martin Clarensius
+- Verktyg: Claude
+
+För chatten på förmiddagen gick det inte att få fram klockslag per fråga, bara att den senast var aktiv 10:46.
+
+### Före 10:46 – Läget i repot, frågor inför mötet och mitt hot
+- Syfte: förbereda mötet och kunna presentera vårt arbete och mitt hot.
+- Mina frågor: en summering av vad vi kommit fram till, öppna frågor att ställa på mötet, mitt hot T-02 på svenska och att hämta senaste main.
+- Output: Claude summerade repot, skrev tio öppna frågor, översatte mitt hot (T-02) på svenska och hämtade main in i min gren utan konflikter.
+
+### Före 10:46 – Regelverk och informationsklassning
+- Syfte: förstå vilka regler som kan gälla för MediNova.
+- Mina frågor: vad som gäller för mindre företag enligt cybersäkerhetslagen, vad GDPR är, vilken typ av regelverk GDPR, NIS2, DORA, PCI DSS, CER, CRA och ISO 27001 är, om MediNova måste följa dem och lärarens motfråga om klass 2 eller klass 3. Jag bad också om en sammanfattning av dagen i olika längd och svårighetsgrad.
+- Output: Claude förklarade regelverken och gav en preliminär bedömning (GDPR gäller, NIS2 troligen, CER okänt, PCI DSS beror på korthanteringen, CRA troligen inte, DORA inte, ISO 27001 frivillig) och förklarade att GDPR inte har numrerade klasser men att journaler och provsvar skulle hamna i den högsta klassen vid en informationsklassning.
+
+### 13:44 – Vad som är kvar i grupprepot
+- Fråga: vad vi behöver göra i grupprepot.
+- Output: Claude gick igenom repot, tavlan och kursmaterialet och listade det som var kvar för vecka 2, bland annat riskregistret, risknivåerna och applicability map.
+
+### 13:56, 13:58, 14:00, 14:00 och 14:02 – Applicability map
+- 13:56 Fråga: om läraren verkligen har sagt att vi ska göra en applicability map. Output: Claude visade var det står i workshopen och i studieguiderna.
+- 13:58 Fråga: var mallen finns. Output: Claude visade filen och dess fält.
+- 14:02 Jag berättade att kollegan redan hade mallen, så vi släpper över den bollen till honom. 
+
+### 14:03 och 14:04 – Senaste versionen och AI-loggen
+- 14:03 Fråga: hämta senaste versionen efter att ändringen var godkänd. Output: Claude hämtade main in i min gren utan konflikter och pushade inget.
+- 14:04 Fråga: skriva dagens AI-logg. Output: detta utkast.
