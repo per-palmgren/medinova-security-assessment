@@ -1,6 +1,6 @@
 # STRIDE – första hothypoteser (vecka 2)
 
-Diagram: [nuläget](../../diagrams/data-flows/vecka-2-medinova-nulaget.png)
+Diagram: [nuläget](../../diagrams/data-flows/vecka-2/vecka-2-medinova-nulaget.png)
 Logg: [AEU-loggen](../../living-document/AEU-Logg/assumptions-evidence-unknowns.md)
 
 | STRIDE | Dataflöde | Möjligt hot | Det här vet vi inte | Möjlig lösning |
