@@ -1,6 +1,6 @@
 # Motivering av poäng – Risk Register v1
 
-Hör till [risk-register-v1.md](../risk-register-v1.md). Riskerna R-01, R-02 och R-03 bygger på threat records T-01, T-02 och T-03. Motiveringen skrevs av Martin Clarensius i `risk/README.md` och flyttades hit 17/12. R-04 (T-04) saknar motivering tills gruppen har beslutat poängen.
+Hör till [risk-register-v1.md](../risk-register-v1.md). Riskerna R-01, R-02 och R-03 bygger på threat records T-01, T-02 och T-03. Motiveringen skrevs av Martin Clarensius i `risk/README.md` och flyttades hit 17/12. Motiveringen för R-04 (T-04) är ett förslag och står sist. Gruppen har inte beslutat poängen.
 
 Nivåer enligt kursens Risk Scoring Rubric: 1–4 Low, 5–9 Moderate, 10–16 High, 17–25 Critical.
 
@@ -31,3 +31,12 @@ Nivåer enligt kursens Risk Scoring Rubric: 1–4 Low, 5–9 Moderate, 10–16 H
 - **T-01:** Vilken inloggningsmetod som passar patienter, till exempel BankID, och vad den kostar i licenser (U-009).
 - **T-02:** Om kontrollen redan finns (U-035, A-012). Ett test i en testmiljö skulle göra antagandet till evidens.
 - **T-03:** Om loggning redan finns (U-014).
+
+## Förslag för R-04 (T-04), inte beslutat av gruppen
+
+| | Sannolikhet | Konsekvens | Uträkning | Nivå | Motivering |
+|---|---|---|---|---|---|
+| Utan åtgärd | 3 | 5 | 3 × 5 = 15 | High | Scenariot är realistiskt. Det finns bara ett eller två leverantörskonton och de beskrivs som särskilt skyddade (E-027), vilket talar mot en fyra. Vi vet inte vad skyddet består av eller om MFA krävs (U-008, U-039), vilket talar mot en tvåa. Konsekvensen är 5 eftersom kontot når journalsystemet, identitetstjänsten och patientportalen samtidigt. |
+| Med åtgärd | 2 | 5 | 2 × 5 = 10 | High | MFA, personliga konton och åtkomst bara vid behov sänker sannolikheten. Konsekvensen är densamma om ett administratörskonto ändå tas över. |
+
+**Vad som skulle ändra bedömningen:** Besked om MFA redan krävs, om kontona är delade och vad säkerhetsgranskningen visade (U-008, U-039, U-040).
