@@ -46,8 +46,8 @@ Utkast skrivet av Claude (AI) utifrån dagens chatt.
 - Output: Claude gick igenom repot mot veckoplanen och föreslog: skriva ner resultatet från Boiler Room måndag 14 december (framför allt avgränsningen för STRIDE), rätta att U-035 och U-036 betyder olika saker i systemöversikten och i A/E/U-loggen, rätta bildlänken i STRIDE-filen, skriva om två eller tre av Martins STRIDE-hypoteser till fullständiga hotbeskrivningar, läsa Data flows.pdf och fylla i loggen för vecka 2 i pull request 48. Riskregistret och regelverkskartan hör till torsdagen.
 
 ### Verifiering och beslut
-- Verifieringsmetod: Claude utgick från repot och veckoplanen i studieguiden för vecka 2. Egen kontroll: _(fyll i)_
-- Accepterat eller avvisat: _(fyll i)_
+- Verifieringsmetod: Claude utgick från repot och veckoplanen i studieguiden för vecka 2. Egen kontroll: Verifierad 
+- Accepterat eller avvisat: Accepterad
 
 ## Onsdag 16 december 2026
 
@@ -62,8 +62,8 @@ Utkast skrivet av Claude (AI) utifrån dagens chatt.
 - Output: Claude svarade att det enligt studieguiden för vecka 2 behövs minst tre prioriterade hot som gruppen har granskat, och att bara T-01 finns i repot. Claude föreslog två threat records till (en patient som ser andras provsvar och missbruk av leverantörskontot), en peer review av alla tre hoten, att rätta numren U-035 och U-036 och en trasig bildlänk, samt att läsa de fyra PDF-filerna och börja på riskregistret och regelverkskartan inför torsdag 17 december. Claude skrev att Canvas och kalendern inte gick att nå.
 
 ### Verifiering och beslut
-- Verifieringsmetod: Claude utgick från repot och studieguiden för vecka 2. Egen kontroll: _(fyll i)_
-- Accepterat eller avvisat: _(fyll i)_
+- Verifieringsmetod: Claude utgick från repot och studieguiden för vecka 2. Egen kontroll: Verifierad 
+- Accepterat eller avvisat: Accepterad
 
 ## Torsdag 17 december 2026
 
@@ -102,5 +102,5 @@ Utkast skrivet av Claude (AI) utifrån dagens chatt.
 - Output: Claude kontrollerade repot och svarade att "accept incoming" hade skrivit över rättningarna i risk/risk-register-v1.md (nivågränserna, preliminär residual risk och R-04 som okänd), medan övriga ändringar kom med i main. Claude frågade om rättningarna ska läggas tillbaka. Det är obesvarat.
 
 ### Verifiering och beslut
-- Verifieringsmetod: Claude utgick från repot, studieguiden för vecka 2 och Risk Scoring Rubric. Egen kontroll: _(fyll i)_
-- Accepterat eller avvisat: jag gav klartecken att pusha strukturändringarna klockan 14.20. Övrigt: _(fyll i)_
+- Verifieringsmetod: Claude utgick från repot, studieguiden för vecka 2 och Risk Scoring Rubric. Egen kontroll: Verifierad 
+- Accepterat eller avvisat: jag gav klartecken att pusha strukturändringarna klockan 14.20. Övrigt: Acceptera, ändringar är gjorda då AI skrev fel.
