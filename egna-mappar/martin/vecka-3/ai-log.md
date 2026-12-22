@@ -5,7 +5,7 @@
 - **Verifieringsmetod:** Claude jämförde med studieguiden för den asynkrona perioden, sidorna i Canvas, AEU-loggen, anteckningarna från samtalet med brandväggsansvarig, dataflödesdiagrammet och filerna i repot.
 - **Godtaget:** T-02 som mitt scenario i Christmas Threat Challenge, utkastet och manuset i min mapp samt den nya frågan U-043 i AEU-loggen.
 - **Ändrat på min begäran:** raden som angav att utkastet var skrivet av Claude togs bort ur challenge-filen, och frågan om Entra ID i molnet lades till under fråga 7.
-- **Inte kontrollerat:** om svagheten i T-02 finns hos MediNova, om provsvar visas i portalen och om brandväggen upptäcker ett ändrat ID. Gruppen har inte granskat utkastet än.
+- **Inte kontrollerat:** om svagheten i T-02 finns hos MediNova, om provsvar visas i portalen och om brandväggen upptäcker ett ändrat ID. Gruppen har sedan dess godkänt challengen.
 
 ## Loggen
 
@@ -33,7 +33,13 @@ Utkast skrivet av Claude (AI) utifrån dagens chatt.
 ### 13:40–13:47 – Loggen, manuset och vad som återstår
 - 13:40 Fråga: lägga in brandväggsfrågan i AEU-loggen. Output: U-042 lades in (ändrad till U-043, eftersom en kollega redan använt U-042).
 - 13:43 Fråga: om det fanns mer att göra denna veckan. Output: en lista för mig och gruppen.
-- 13:46 Fråga: lägga manuset i samma mapp, och besked att jag sett videon. Output: manus-t-02.md lades i vecka-3.
+- 13:46 Fråga: lägga manuset i samma mapp, och besked att jag sett videon. Output: forklaring-challange-02.md lades i vecka-3.
 - 13:46 Fråga: vad mer som ska göras. Output: en lista med nästa steg.
 - 13:47 Besked om att mina punkter var klara, och fråga om AI-loggen och gruppens kvarvarande arbete. Output: detta utkast och en genomgång av gruppens uppgifter.
 - 13:51 Besked: U-042 är ändrad till U-043. Output: hänvisningarna rättades till U-043.
+- 14:27 Fråga: gå igenom allt och se om det är något mer som ska göras. Output: en lista över mina punkter, gruppens punkter och det som kommer senare.
+- 14:32 Fråga: fixa mina fyra punkter, med AI-loggen under `egna-mappar/` och det nya filnamnet. Output: T-02, R-02, Living Document del 2, systemkontextdiagrammet och AI-loggen uppdaterades. Inte granskat av gruppen.
+- 14:38 Fråga: ge systemkontextdiagrammet samma tema som dataflödesdiagrammet. Output: diagrammet ritades om med samma zoner, färger och former (`.svg` och `.png`).
+- 14:39 Fråga: skillnaden mellan dataflödesdiagram och systemkontextdiagram. Output: en förklaring och förslaget att förenkla systemkontexten.
+- 14:40 Påstående: diagrammen ser likadana ut. Output: systemkontexten ritades om så att MediNova är en enda ruta med användare och externa parter runt.
+- 14:42 Besked: pusha allt till GitHub. Output: ändringarna sparades och pushades till grenen `Martin-Clarensius`.

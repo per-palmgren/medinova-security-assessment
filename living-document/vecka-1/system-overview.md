@@ -3,7 +3,7 @@
 > **Status:** Uppdaterat utkast 22 december, skrivet av Claude (AI). Inte granskat av gruppen. Bygger på kursmaterialet, Boiler Room 7 december, mötessammanfattningen 9 december och samtalet med brandväggsansvarig 16 december. Uppgifterna från samtalet är inte kontrollerade mot systemdokumentation.
 >
 > **Diagram (redigerbar källa och bild):**
-> - Systemkontext: `diagrams/system-context/medinova-system-context.dot` och `.png`
+> - Systemkontext: `diagrams/system-context/medinova-system-context.svg` och `.png`
 > - Dataflöden: `diagrams/data-flows/vecka-3/vecka-3-medinova-nulaget.svg` och `.png`
 >
 > **Så läser du diagrammen:** heldragen linje = stöds av evidens eller kursmaterial. Streckad linje = antagande eller okänt. Zonindelningen inne i MediNova är ett antagande, eftersom vi inte vet var något lagras eller hur nätet är uppdelat (U-018, U-020).
@@ -123,7 +123,7 @@ Outsourcad IT-leverantör (E1), Microsoft 365 (E2), betalleverantör (E3), 1177 
 
 ## 6. Antaganden och luckor som påverkar modellen
 
-Befintliga poster: A-001 till A-005, A-011, A-012 samt U-003, U-004, U-006 till U-010, U-012, U-014, U-016 till U-021, U-028, U-034 till U-041 och U-043. U-042 är en kollegas post.
+Befintliga poster: A-001 till A-005, A-011, A-012 samt U-003, U-004, U-006 till U-010, U-012, U-014, U-016 till U-021, U-028, U-034 till U-043.
 
 ### Tre största luckorna i modellen
 

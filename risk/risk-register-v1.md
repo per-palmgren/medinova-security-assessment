@@ -47,13 +47,13 @@ Nivåer enligt kursens Risk Scoring Rubric: 1–4 Low, 5–9 Moderate, 10–16 H
 | **Vulnerability / weakness** | Systemet kanske inte kontrollerar att provsvaren tillhör den inloggade patienten (U-035). |
 | **Attack path** | Angriparen loggar in med sitt eget konto, hittar ett ID i begäran, byter till en annan patients ID och skickar den igen. Att begäran innehåller ett ID som går att ändra är inte bekräftat. |
 | **Potential consequences** | Många patienters provsvar kan läsas av en enda person. Personuppgiftsincident som kan behöva anmälas till IMY, och skadat förtroende. |
-| **Existing controls** | Inloggning krävs (E-022, E-023). Kontroll av vem som äger provsvaret är inte verifierad. Brandväggsansvarig tror att journalsystemet gör den (A-012, låg säkerhet). |
+| **Existing controls** | Inloggning krävs (E-022, E-023). Kontroll av vem som äger provsvaret är inte verifierad. Brandväggsansvarig tror att journalsystemet gör den (A-012, låg säkerhet). En WAF finns (E-022), men det är okänt om den stoppar ett ändrat ID (U-043). |
 | **Likelihood** | 3 |
 | **Impact** | 5 |
 | **Initial risk score** | 15 – High |
 | **Proposed treatment** | Reduce. Kontrollera på serversidan vid varje begäran att provsvaret tillhör den inloggade patienten. Utgå från identiteten i sessionen, aldrig från ett ID som patienten skickar. Testa kontrollen i testmiljö och granska loggar efter tidigare obehörig åtkomst. |
 | **Risk owner** | Förvaltaren av journalsystemet. Personen är okänd (U-037). |
-| **Assumptions / unknowns** | A-012, U-035, U-037 och U-041 (hur journalsystemet vet vilken patient som är inloggad). Det är inte känt om svagheten finns eller har utnyttjats. |
+| **Assumptions / unknowns** | A-012, U-035, U-037, U-041 (hur journalsystemet vet vilken patient som är inloggad) och U-043 (om WAF:en stoppar ett ändrat ID). Det är inte känt om svagheten finns eller har utnyttjats. |
 | **Residual risk** | Inte bedömd. Bedöms när kontrollen är införd och testad. Gruppens förväntade nivå: 1 × 5 = 5, Moderate. |
 
 ## R-03 – Åtkomst till patientjournaler kan inte spåras
