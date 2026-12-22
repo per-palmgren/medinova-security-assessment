@@ -1,22 +1,38 @@
 digraph context {
   graph [rankdir=TB, fontname="DejaVu Sans", labelloc=t, nodesep=0.6, ranksep=0.9, dpi=120,
-         label="MediNova – systemkontext (utkast)\nHeldragen linje = känt     Streckad linje = antagande eller okänt"];
+         label="MediNova – systemkontext (utkast 22 december, inte granskat av gruppen)\nHeldragen linje = känt     Streckad linje = antagande eller okänt\nDMZ, brandvägg, Entra ID och Active Directory: samtalet med brandväggsansvarig (E-021 till E-027)"];
   node [fontname="DejaVu Sans", shape=box, style="rounded,filled", fillcolor="#fff4d6"];
   edge [fontname="DejaVu Sans", fontsize=10];
   patient [label="Patienter", shape=ellipse, fillcolor="#e8f0fe"];
   personal [label="Personal", shape=ellipse, fillcolor="#e8f0fe"];
+  itteam [label="Internt IT-team", shape=ellipse, fillcolor="#e8f0fe"];
+  it [label="IT-leverantör"];
+  entra [label="Entra ID\n(Microsoft, moln)"];
   subgraph cluster_m { label="MediNova"; color="#1a56db"; style=rounded;
     node [fillcolor="#d9ead3"];
-    portal [label="Patientportal"]; lab [label="Laboratorium"]; journal [label="Journalsystem"]; }
-  betal [label="Betalleverantör"]; it [label="IT-leverantör"];
-  externa [label="1177, primärvård,\nFörsäkringskassan"]; m365 [label="Microsoft 365"];
-  patient -> portal [label="bokning, inloggning"];
-  portal -> journal [style=dashed];
+    subgraph cluster_dmz { label="DMZ"; color="#c0392b"; style=dashed;
+      waf [label="Webbapplikations-\nbrandvägg"]; portal [label="Patientportal"]; }
+    ad [label="Lokal Active Directory"];
+    admin [label="Administrationsåtkomst\n(hanteringsnät)"];
+    lab [label="Laboratorium"]; journal [label="Journalsystem"]; }
+  betal [label="Betalleverantör"];
+  externa [label="1177, primärvård, sekundärvård,\nFörsäkringskassan, regioner"];
+  m365 [label="Microsoft 365"];
+  patient -> waf [label="bokning, inloggning"];
+  waf -> portal;
+  portal -> entra [label="inloggning"];
+  portal -> journal [label="provsvar", style=dashed];
   portal -> betal [label="betalning"];
   lab -> journal [label="provsvar", style=dashed];
+  personal -> ad [label="inloggning", style=dashed];
+  ad -> entra [label="synk vid behov"];
   personal -> journal [label="journalföring"];
   personal -> m365 [label="e-post, Teams"];
-  it -> journal [label="drift", style=dashed];
+  it -> admin [label="drift"];
+  itteam -> admin [label="administration", style=dashed];
+  admin -> journal [style=dashed];
+  admin -> portal [style=dashed];
+  admin -> entra [style=dashed];
   journal -> externa [label="journal, intyg", style=dashed];
   journal -> m365 [label="patientdata?", style=dashed];
 }
