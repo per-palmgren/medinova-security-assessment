@@ -93,6 +93,10 @@ Teamets gemensamma index. Varje post har ett unikt ID: E-001, A-001 eller U-001.
 | U-012 | Unknown | Vem ansvarar för backuper, var lagras de och testas återläsning? | Boiler Room 7/12 |  | Medel | Recover-fasen: backup exists ≠ backup is trusted. | [namn] | Fråga IT-leverantör (Boiler Room 14/12) | Open · 2026-12-07. 9/12: återkommer i mötessammanfattning v2 ("Finns det reservrutiner och backup, och har de testats?"). |
 | U-013 | Unknown | Vad menades med "tidsskrivning": tidbokning eller journalskrivning? | Boiler Room 7/12 |  | Låg | Påverkar vilka tjänster som är kritiska. | [namn] | Fråga Intervjupersonen (Boiler Room 14/12) | Open · 2026-12-07 |
 | U-014 | Unknown | Loggas åtkomst till patientdata, så att det syns vem som läst vad? | Boiler Room 7/12 |  | Hög | Spårbarhet och repudiation i STRIDE. | [namn] | Fråga IT-ansvarig (Boiler Room 14/12) | Open · 2026-12-07 17/12: prioritet höjd från Medel till Hög, eftersom loggning och kontroll av åtkomst är lagkrav enligt applicability matrix v1 (4 kap. 3 § patientdatalagen). |
+| U-044 | Unknown | Hur länge sparas åtkomstloggar för patientjournaler? | Threat record T-03 | T-03 | Hög | Behövs för att veta hur långt tillbaka åtkomst kan utredas. | [namn] | Fråga IT-ansvarig | Open |
+| U-045 | Unknown | Vem ansvarar för att hantera och skydda åtkomstloggarna? | Threat record T-03 | T-03 | Hög | Ansvar behövs för att säkerställa kontroll över loggarna. | [namn] | Fråga IT-ansvarig | Open |
+| U-046 | Unknown | Vem granskar åtkomstloggarna och hur ofta? | Threat record T-03 | T-03 | Hög | Regelbunden granskning kan upptäcka obehörig åtkomst. | [namn] | Fråga IT-ansvarig | Open |
+| U-047 | Unknown | Kan åtkomstloggar ändras eller raderas utan att det upptäcks? | Threat record T-03 | T-03 | Hög | Loggarnas integritet behövs för tillförlitliga utredningar. | [namn] | Fråga IT-ansvarig | Open |
 | U-015 | Unknown | Vem äger respektive tillgång (AS-001–AS-010) hos MediNova? | Asset inventory-utkast 8/12 |  | Hög | Asset inventory kräver ägare. | [namn] | Fråga VD, verksamhetschef (Boiler Room 14/12) | Open · 2026-12-07 |
 | U-016 | Unknown | Vilken betalleverantör används, och passerar kortdata MediNovas system? | Asset inventory-utkast 8/12 |  | Medel | Betalflödet i diagrammet; PCI DSS vecka 2. | [namn] | Fråga IT-ansvarig, ekonomi (Boiler Room 14/12) | Open · 2026-12-07; 9/12: fortfarande obesvarad (mötessammanfattning 9/12). Ställd som: "Vilka betaltjänster används, och hanterar Medinova kortuppgifter själva?" |
 | U-017 | Unknown | Vilket system används för journal och bokning, och är de samma system? | Asset inventory-utkast 8/12 |  | Hög | Avgör antal tillgångar och dataflöden. | [namn] | Fråga IT-ansvarig (Boiler Room 14/12) | Open · 2026-12-07 |
@@ -181,6 +185,7 @@ Dokumentera den tolkning teamet använder tills bättre information finns. Antag
 
 ## 4. Unknowns-logg
 
+
 Formulera informationsluckan som en konkret fråga. Beskriv varför svaret behövs och hur teamet tänker få fram det.
 
 | Unknown ID | Fråga / informationslucka | Varför svaret behövs | Prioritet | Informationsägare / källa | Deadline | Utfall / relaterad evidens |
@@ -228,6 +233,10 @@ Formulera informationsluckan som en konkret fråga. Beskriv varför svaret behö
 | U-041 | Hur vet journalsystemet vilken patient som är inloggad, när identiteten kommer från Entra ID i molnet och journalsystemet troligen inte körs på Microsoft? | Avgör om identiteten kan förfalskas eller ändras på vägen till journalen. | Hög | EHR-förvaltaren (U-037) |  | Öppen. Relaterad: U-035, DF-05 |
 | U-043 | Upptäcker och stoppar webbapplikationsbrandväggen att någon byter ID i en begäran om provsvar? | Avgör sannolikheten för att en patient kan se någon annans provsvar (T-02). | Medel | Brandväggsansvarig |  | Öppen. Relaterad: U-035, E-022 |
 | U-042 | Begränsar WAF eller Entra ID upprepade misslyckade inloggningar i patientportalen? | Avgör hur lätt det är att gissa eller testa stulna lösenord. | Hög | Brandväggsansvarig, IT-ansvarig |  | Öppen. Relaterad: U-009, E-022, E-023 |
+| U-044 | Hur länge sparas åtkomstloggar för patientjournaler? | Behövs för att veta hur långt tillbaka åtkomst kan utredas. | Hög | IT-ansvarig |  | Öppen |
+| U-045 | Vem ansvarar för att hantera och skydda åtkomstloggarna? | Ansvar behövs för att säkerställa kontroll över loggarna. | Hög | IT-ansvarig |  | Öppen |
+| U-046 | Vem granskar åtkomstloggarna och hur ofta? | Regelbunden granskning kan upptäcka obehörig åtkomst. | Hög | IT-ansvarig |  | Öppen |
+| U-047 | Kan åtkomstloggar ändras eller raderas utan att det upptäcks? | Loggarnas integritet behövs för tillförlitliga utredningar. | Hög | IT-ansvarig |  | Öppen |
 
 ## 5. Veckovis review
 
