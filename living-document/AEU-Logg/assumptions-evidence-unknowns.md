@@ -119,6 +119,7 @@ Teamets gemensamma index. Varje post har ett unikt ID: E-001, A-001 eller U-001.
 | U-039 | Unknown | Var ligger leverantörskontona (hanteringsnät, AD eller Entra ID), delas de mellan personer, och krävs inloggning i flera steg? | E-027, brandväggsansvarig har inte kontrollerat | U-006, U-008, A-004 | Hög | Leverantörsåtkomst kan inte spåras eller begränsas. | [namn] | Fråga Brandväggsansvarig, IT-leverantör | Open · 2026-12-16 |
 | U-040 | Unknown | Vilken säkerhetsgranskning har gjorts nyligen, och kan vi få ta del av resultatet? | Brandväggsansvarig nämnde en säkerhetsgranskning (samtal 16/12) | U-028 | Medel | Kan bli stark evidens om befintliga kontroller. | [namn] | Fråga Brandväggsansvarig | Open · 2026-12-16 |
 | U-041 | Unknown | Hur vet journalsystemet vilken patient som är inloggad, när identiteten kommer från Entra ID i molnet och journalsystemet troligen inte körs på Microsoft? | E-023, E-025, A-011, A-012 | U-035, DF-05 | Hög | Avgör om identiteten kan förfalskas eller ändras på vägen till journalen. | [namn] | Fråga EHR-förvaltaren (U-037) | Open · 2026-12-16 |
+| U-043 | Unknown | Upptäcker och stoppar webbapplikationsbrandväggen att någon byter ID i en begäran om provsvar? | Christmas Threat Challenge för T-02, 22/12, E-022 | U-035, DF-05 | Medel | Vi kan räkna med ett skydd som inte finns, eller missa ett som finns. | [namn] | Fråga Brandväggsansvarig | Open · 2026-12-22 |
 
 > **Prioritera:** Hantera först poster med hög möjlig påverkan och låg säkerhetsgrad. De utgör ofta de största analysriskerna.
 
@@ -223,6 +224,7 @@ Formulera informationsluckan som en konkret fråga. Beskriv varför svaret behö
 | U-039 | Var ligger leverantörskontona (hanteringsnät, AD eller Entra ID), delas de mellan personer, och krävs inloggning i flera steg? | Leverantörsåtkomst kan inte spåras eller begränsas. | Hög | Brandväggsansvarig, IT-leverantör |  | Öppen. Relaterad: U-006, U-008, A-004 |
 | U-040 | Vilken säkerhetsgranskning har gjorts nyligen, och kan vi få ta del av resultatet? | Kan bli stark evidens om befintliga kontroller. | Medel | Brandväggsansvarig |  | Öppen. Relaterad: U-028 |
 | U-041 | Hur vet journalsystemet vilken patient som är inloggad, när identiteten kommer från Entra ID i molnet och journalsystemet troligen inte körs på Microsoft? | Avgör om identiteten kan förfalskas eller ändras på vägen till journalen. | Hög | EHR-förvaltaren (U-037) |  | Öppen. Relaterad: U-035, DF-05 |
+| U-043 | Upptäcker och stoppar webbapplikationsbrandväggen att någon byter ID i en begäran om provsvar? | Avgör sannolikheten för att en patient kan se någon annans provsvar (T-02). | Medel | Brandväggsansvarig |  | Öppen. Relaterad: U-035, E-022 |
 
 ## 5. Veckovis review
 
