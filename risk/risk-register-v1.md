@@ -99,6 +99,7 @@ Nivåer enligt kursens Risk Scoring Rubric: 1–4 Low, 5–9 Moderate, 10–16 H
 | **Risk owner** | IT-ansvarig (förslag). Vem som beslutar om administratörskonton är okänt (U-007). |
 | **Assumptions / unknowns** | A-004, U-006, U-007, U-008, U-014, U-039, U-040. |
 | **Residual risk** | Inte bedömd. Bedöms när åtgärderna är införda och testade. Förslag på förväntad nivå, inte beslutat av gruppen: 2 × 5 = 10, High. |
+| **Change trigger** | Bekräftas det att flerfaktorsautentisering redan krävs och att kontona är personliga sänks sannolikheten från 3 till 2 (2 × 5 = 10, High) (U-008, U-039). Visar det sig att flerfaktorsautentisering saknas eller att kontona delas höjs sannolikheten från 3 till 4 (4 × 5 = 20, Critical). Resultatet av säkerhetsgranskningen kan ändra sannolikheten åt båda hållen (U-040). Når kontot färre system än vi antar omprövas konsekvensen (U-006). |
 
 ## Gruppen behöver besluta
 
