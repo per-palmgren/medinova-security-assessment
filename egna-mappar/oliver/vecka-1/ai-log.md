@@ -107,6 +107,17 @@ Personlig AI-logg för Kurs 3 "Grundläggande IT-säkerhet och Threat Modelling"
 | **Decision** | ⚠️ Ej beslutat. Oliver avgör vad som används i gruppens rollmatris. |
 | **Owner/date** | Oliver, 2026-12-09 |
 
+### 2026-12-10 · #9 · Scrum som arbetssätt i gruppen
+
+| Fält | Innehåll |
+|---|---|
+| **Tool and purpose** | Claude. Syfte: få Scrum förklarat och skriva ihop gruppens arbetssätt i ett dokument. |
+| **Input scope** | Gruppens rollfördelning och regler för omröstning, som Oliver skrev in. Inga känsliga uppgifter. |
+| **Relevant output** | Förklaring av roller, sprint och möten. Påpekande att en Scrum Master normalt inte har beslutanderätt. Dokument med gruppens roller, beslutsregler och arbetsflöde, skrivet av Claude. |
+| **Verification** | Rollerna och reglerna kommer från gruppen. Sprintlängd och mötestider lämnades tomma, eftersom gruppen inte hade bestämt dem. |
+| **Decision** | Revise: rollerna och regeln vid lika röstetal ändrades, så att Product Owner avgör i stället för Scrum Master. Reject: förslaget om att rotera roller togs inte med. |
+| **Owner/date** | Oliver, 2026-12-10 |
+
 ---
 
 ## Mall för nya poster
