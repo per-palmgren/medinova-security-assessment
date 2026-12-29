@@ -1,6 +1,6 @@
 # Motivering av poäng – Risk Register v1
 
-Hör till [risk-register-v1.md](../risk-register-v1.md). Riskerna R-01, R-02 och R-03 bygger på threat records T-01, T-02 och T-03. Motiveringen skrevs av Martin Clarensius i `risk/README.md` och flyttades hit 17/12. Motiveringen för R-04 (T-04) står sist. Gruppen är överens om poängen 3 × 5 = 15 (29/12). Nivån med åtgärd är fortfarande ett förslag.
+Hör till [risk-register-v1.md](../risk-register-v1.md). Riskerna R-01, R-02 och R-03 bygger på threat records T-01, T-02 och T-03. Motiveringen skrevs av Martin Clarensius i `risk/README.md` och flyttades hit 17/12. Motiveringen för R-04 (T-04) står sist. Gruppen är överens om poängen 3 × 5 = 15 och om IT-ansvarig som ägare (29/12). Nivån med åtgärd är fortfarande ett förslag.
 
 Nivåer enligt kursens Risk Scoring Rubric: 1–4 Low, 5–9 Moderate, 10–16 High, 17–25 Critical.
 
