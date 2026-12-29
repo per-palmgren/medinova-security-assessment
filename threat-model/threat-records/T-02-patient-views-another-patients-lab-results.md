@@ -6,6 +6,7 @@
 | **Threat ID** | T-02 |
 | **Component or data flow** | Viewing lab results: DF-04 Patient → WAF → patient portal (DMZ) → DF-05 EHR system → DF-06 medical record database → DF-07 results displayed to the patient. |
 | **STRIDE category** | Information Disclosure |
+| **Why this category** | A patient's lab results are disclosed to a person who is not authorised to see them. |
 | **Threat scenario** | A patient who is logged in with their own account changes the patient ID in a request for lab results. If the system does not check that the results belong to that patient, it returns another patient's lab results. |
 | **Attack path or prerequisite** | 1. The attacker logs in to the portal as themselves. 2. They request their own lab results and notice an ID in the request. 3. They change it to another patient's ID and send the request again. 4. The EHR system fetches the results without checking who owns them, and the portal displays them. **Prerequisites:** the portal is reachable from the internet (E-021); the request contains an ID that the patient can change (not confirmed); the check of who owns the results is missing or flawed (not confirmed, U-035). |
 | **Potential consequence** | Confidentiality: health data and lab results are disclosed to an unauthorised person. If the attack can be repeated with many IDs, many patients could be affected. Patients: distress or harm from having sensitive health information exposed. Business: MediNova may have to report a personal data breach and could lose patient trust. |
