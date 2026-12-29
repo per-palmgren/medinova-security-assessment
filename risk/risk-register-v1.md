@@ -53,8 +53,9 @@ Nivåer enligt kursens Risk Scoring Rubric: 1–4 Low, 5–9 Moderate, 10–16 H
 | **Initial risk score** | 15 – High |
 | **Proposed treatment** | Reduce. Kontrollera på serversidan vid varje begäran att provsvaret tillhör den inloggade patienten. Utgå från identiteten i sessionen, aldrig från ett ID som patienten skickar. Testa kontrollen i testmiljö och granska loggar efter tidigare obehörig åtkomst. |
 | **Risk owner** | Förvaltaren av journalsystemet. Personen är okänd (U-037). |
-| **Assumptions / unknowns** | A-012, U-035, U-037, U-041 (hur journalsystemet vet vilken patient som är inloggad) och U-043 (om WAF:en stoppar ett ändrat ID). Det är inte känt om svagheten finns eller har utnyttjats. |
-| **Residual risk** | Inte bedömd. Bedöms när kontrollen är införd och testad. Gruppens förväntade nivå: 1 × 5 = 5, Moderate. |
+| **Assumptions / unknowns** | A-012, U-035, U-037, U-041 (hur journalsystemet vet vilken patient som är inloggad) och U-043 (om WAF:en stoppar ett ändrat ID). Det är inte känt om svagheten finns eller har utnyttjats. Muntliga uppgifter 16/12 (E-029, E-030) tyder på att det kan ha hänt. De är inte verifierade, så sannolikheten är kvar på 3. Se U-048. |
+| **Residual risk** | Preliminär bedömning: 1 × 5 = 5, Moderate, förutsatt att kontrollen är införd och testad. Bedöms om efter testet. |
+| **Change trigger** | Bekräftar loggen att en patient har sett en annan patients uppgifter höjs sannolikheten från 3 till 4 (4 × 5 = 20, Critical) (U-048). Visar ett test att kontrollen finns och fungerar sänks sannolikheten. |
 
 ## R-03 – Åtkomst till patientjournaler kan inte spåras
 
