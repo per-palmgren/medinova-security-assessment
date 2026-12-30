@@ -78,6 +78,7 @@ Nivåer enligt kursens Risk Scoring Rubric: 1–4 Low, 5–9 Moderate, 10–16 H
 | **Risk owner** | Verksamhetschefen ansvarar för granskningen. Journalsystemets förvaltare (U-037) tar fram loggen. |
 | **Assumptions / unknowns** | U-014. Hur länge loggar sparas och vem som äger dem är okänt. Loggning, stickprovskontroller och lagring i minst fem år är föreskriftskrav (HSLF-FS 2016:40, 4 kap. 9–9 b §§). Kravet visar inte att det görs. |
 | **Residual risk** | Inte bedömd. Bedöms när loggning och granskning är införda och testade. Gruppens förväntade nivå: 2 × 3 = 6, Moderate. |
+| **Change trigger** | **Likelihood increases:** If an investigation or log review shows that patient record access is not logged consistently, or that logs can be modified or deleted without detection. **Likelihood decreases:** If verification confirms that all patient record access through DF-04–DF-07 and DF-11 is logged with user identity, patient record, timestamp and action, and that logs are protected and regularly reviewed. **Impact changes:** If the investigation shows that access logs are available and sufficient to identify affected users and patient records, reassess the impact. If logging gaps prevent investigations, the impact may remain high. |
 
 ## R-04 – Övertaget administratörskonto hos IT-leverantören
 
