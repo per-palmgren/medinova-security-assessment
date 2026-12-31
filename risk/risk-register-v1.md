@@ -30,7 +30,7 @@
 | **Proposed treatment** | Reduce. Kräv inloggning i flera steg för patienter, och spärra eller fördröj inloggningen efter upprepade misslyckade försök. |
 | **Risk owner** | IT-ansvarig, tillsammans med den som förvaltar Entra ID |
 | **Assumptions / unknowns** | U-009 (om flera steg krävs), U-014 (om åtkomst loggas). Flerfaktorsautentisering är ett föreskriftskrav för patienters egen åtkomst (HSLF-FS 2016:40, 4 kap. 11 §). Kravet visar inte att skyddet finns. Om det visar sig finnas ska sannolikheten sänkas. |
-| **Residual risk** | Inte bedömd. Bedöms när åtgärderna är införda och testade. Gruppens förväntade nivå: 2 × 4 = 8, medel. |
+| **Residual risk** | Inte bedömd. Bedöms när åtgärderna är införda och testade. Gruppens förväntade nivå: 2 × 4 = 8, medel. || **Change trigger** | Bekräftas det att flerfaktorsautentisering redan krävs för patienter sänks sannolikheten från 4 till 2 (2 × 4 = 8, Moderate) (U-009). Visar loggar att patientkonton har tagits över höjs sannolikheten från 4 till 5 (5 × 4 = 20, Critical). Bekräftas det att enbart lösenord räcker är sannolikheten kvar på 4, eftersom bedömningen redan utgår från det (A-013). Visar det sig att provsvar inte visas i portalen omprövas konsekvensen. |
 
 ## R-02 – Patient ser en annan patients provsvar
 
