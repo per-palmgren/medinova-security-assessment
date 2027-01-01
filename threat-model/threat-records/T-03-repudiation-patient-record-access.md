@@ -28,4 +28,10 @@
 
 **7. Risk and impact:** Insufficient audit evidence could make investigations difficult, weaken accountability and reduce confidence in the protection of patient information. The assessment depends on verifying how access logging and log protection actually work.
 
-**Evidence references:** E-029 and E-030. Their specific observations and reliability should be checked against the A/E/U evidence log before drawing conclusions.
+
+
+**Related incident context (not proof of deficient logging):**
+
+E-029 records a patient's report that they could see another patient's journal. E-030 records an oral statement from an unidentified supplier representative that EHR logs showed content for a user that did not match the person's identity during 07:50–08:10.
+
+Neither entry establishes that access logs are missing or incomplete. The underlying logs and written confirmation have not been reviewed.
